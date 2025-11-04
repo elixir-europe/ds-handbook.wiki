@@ -1,5 +1,5 @@
-Created at: BioHackathon 2025 Project #2
--------
+**Created at: BioHackathon 2025 Project #2**
+
 Note: the titles used for each user are only for the purpose of understanding how each of these user personas may interact with the resources. They are not intended to be publicly availbale but inform how we structure the layout of the pages based on the most important user persona using them. For instance, junior staff will use the guidance pages more so than the case studies and maturity indicators. 
 
 
