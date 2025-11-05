@@ -73,7 +73,12 @@ Each Indicator level should use a Heading 2 following the style:
 - Level 2 – [Indicator name]
 ... and subsequently. 
 
-Note: we use the British English form for dashes. This is an N Dash for separating clauses or parenthetical information with a space on either side, instead of an M Dash with no spaces on either side (American style). 
+Note: we use the British English form for dashes. This is an N Dash for separating clauses or parenthetical information with a space on either side, instead of an M Dash with no spaces on either side (American style). See style guides for more [add link]. 
+
+- Relationship pages
+   - What to do to level up [connect to relevant guidance pages]
+   - How has it been done elsewhere [connect to relevant case studies] 
+
 
 ## Tree structure
 - Maturity Model Indicators
