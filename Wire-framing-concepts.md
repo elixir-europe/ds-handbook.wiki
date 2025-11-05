@@ -44,7 +44,7 @@ Note: need to create a layout template that allows for a higlight box containing
 
 - Appproach (mandatory). What steps were taken to address the challenge? Who led and supported it (institutions, networks, funders)? Which tools, frameworks, or communities were used (e.g. RDMkit, ELIXIR platforms, EOSC initiatives)? Was this a new initiative or built upon existing work?
 
-- Ouctomes & Impact. What changed as a result? Any measurable outputs (e.g. new policies, networks, training modules, adoption statistics)? Broader benefits for researchers, data stewards, or institutions.
+- Outcomes & Impact. What changed as a result? Any measurable outputs (e.g. new policies, networks, training modules, adoption statistics)? Broader benefits for researchers, data stewards, or institutions.
 
 - Lessons learned & Recommendations (mandatory). What worked well — and why? What didn’t work — and how was it adapted? Advice for others who want to replicate or scale the approach.
 
