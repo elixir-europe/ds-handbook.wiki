@@ -38,15 +38,15 @@ Who/What was affected (e.g. lack of training, unclear roles, fragmented coordina
 
 ### Headings
 
-- **Appproach (mandatory)**. What steps were taken to address the challenge? Who led and supported it (institutions, networks, funders)? Which tools, frameworks, or communities were used (e.g. RDMkit, ELIXIR platforms, EOSC initiatives)? Was this a new initiative or built upon existing work?
+- Appproach (mandatory). What steps were taken to address the challenge? Who led and supported it (institutions, networks, funders)? Which tools, frameworks, or communities were used (e.g. RDMkit, ELIXIR platforms, EOSC initiatives)? Was this a new initiative or built upon existing work?
 
-- ** Ouctomes & Impact. ** What changed as a result? Any measurable outputs (e.g. new policies, networks, training modules, adoption statistics)? Broader benefits for researchers, data stewards, or institutions.
+- Ouctomes & Impact. What changed as a result? Any measurable outputs (e.g. new policies, networks, training modules, adoption statistics)? Broader benefits for researchers, data stewards, or institutions.
 
-- ** Lessons learned & Recommendations (mandatory)**. What worked well — and why? What didn’t work — and how was it adapted? Advice for others who want to replicate or scale the approach.
+- Lessons learned & Recommendations (mandatory). What worked well — and why? What didn’t work — and how was it adapted? Advice for others who want to replicate or scale the approach.
 
-- **Next steps or/and sustainability.** How was this funded, what are the future plans?
+- Next steps or/and sustainability. How was this funded, what are the future plans?
 
-- **Resources & References.** Links to: RDMkit pages or other handbook sections; Publications, policies, GitHub repositories, templates; Contact person or organisation for follow-up
+- Resources & References. Links to: RDMkit pages or other handbook sections; Publications, policies, GitHub repositories, templates; Contact person or organisation for follow-up
 
 ### Relationships 
 - What is the theory? [connect to guidance pages realted to case study]
