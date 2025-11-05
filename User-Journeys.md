@@ -2,9 +2,6 @@
 
 Note: the titles used for each user are only for the purpose of understanding how each of these user personas may interact with the resources. They are not intended to be publicly availbale but inform how we structure the layout of the pages based on the most important user persona using them. For instance, junior staff will use the guidance pages more so than the case studies and maturity indicators. 
 
-
-Note: the titles used for each user are only for the purpose of understanding how each of these user personas may interact with the resources. They are not intended to be publicly available but inform how we structure the layout of the pages based on the most important user persona using them. For instance, junior staff will use the guidance pages more so than the case studies and maturity indicators. 
-
 ## Junior Data Steward
 Primary pages: Guidance
 Most junior data stewards will consult the RDMkit more than the DS Handbook. Their primary use will be the guidance pages, with the possibility to access Case Studies and Maturity Model Indicators from the related information at the bottom of each page. 
