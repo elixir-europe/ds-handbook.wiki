@@ -39,7 +39,7 @@ Case study landing page
  - Case study 3
 
 ## Brainstorm
-![alt](url)
+![IMG_0152](https://github.com/user-attachments/assets/fad8e10d-3844-4fce-8faa-b6159a5fdda6)
 
 # Maturity Model Indicator layouts
 ## Landing page
