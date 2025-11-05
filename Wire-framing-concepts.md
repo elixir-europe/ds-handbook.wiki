@@ -1,7 +1,7 @@
 # Guidance layouts
-Note: guidance has been picked as the correct naming for our handbook as it stands today. Guidalines imply a sepecific workflow, guidance reflects a more general advice. 
+Note: guidance has been picked as the correct naming for our handbook as it stands today. Guidelines imply a sepecific workflow, guidance reflects a more general advice. 
 ## Landing page
-Guidance pages will not be grouped into different categories at this stage. This will only take place when the amount of cases increases to more than 20.
+Guidance pages will not be grouped into different categories at this stage. This will only take place when the amount of pages increases to more than 20.
 
 ## Individual pages
 This page layout is based on its primary user persona (the junior data steward or soon-to-be one).
