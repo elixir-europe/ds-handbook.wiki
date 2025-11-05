@@ -63,7 +63,36 @@ Case study landing page
 
 # Maturity Model Indicator layouts
 ## Landing page
+The landing page of this section differs from all other sections. It is not automatically generated with tiles from the child pages of this section. Instead an accordion style page is created to offer an overview of all indicators and domains. Such a page will need to be manually udpated every time a title or indicator is updated on each child page. 
 
 ## Individual pages
+The context must include only one paragraph to set the scene for these pages, and should appear right underneath the Indicator title without adding any "context" heading.
+
+Each Indicator level should use a Heading 2 following the style:
+- Level 1 – [Indicator name]
+- Level 2 – [Indicator name]
+... and subsequently. 
+
+Note: we use the British English form for dashes. This is an N Dash for separating clauses or parenthetical information with a space on either side, instead of an M Dash with no spaces on either side (American style). 
 
 ## Tree structure
+- Maturity Model Indicators
+   - Domain
+      - Indicator
+      - Indicator
+      - Indicator
+   - Domain
+      - Indicator
+      - Indicator
+   - Domain
+      - Indicator
+      - Indicator
+      - Indicator 
+      - Indicator 
+   - Domain 
+      - Indicator
+      - Indicator
+   - About Maturity Model (pulling the information that exists under About parent folder)
+
+## Brainstorming
+![IMG_0153](https://github.com/user-attachments/assets/e940cb10-46e2-4bb2-b5d9-5048ec39ee3b)
