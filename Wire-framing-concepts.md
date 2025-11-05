@@ -53,7 +53,7 @@ Note: need to create a layout template that allows for a higlight box containing
 - Resources & References. Links to: RDMkit pages or other handbook sections; Publications, policies, GitHub repositories, templates; Contact person or organisation for follow-up
 
 ### Relationships 
-- What is the theory? [connect to guidance pages realted to case study]
+- What is the theory? [connect to guidance pages related to case study]
 - Where does this fit on the maturity journey? [connect to maturity model indicators relevant to the case]
 
 ## Tree structure
@@ -67,7 +67,8 @@ Case study landing page
 
 # Maturity Model Indicator layouts
 ## Landing page
-The landing page of this section differs from all other sections. It is not automatically generated with tiles from the child pages of this section. Instead an accordion style page is created to offer an overview of all indicators and domains. Such a page will need to be manually udpated every time a title or indicator is updated on each child page. 
+The landing page of this section differs from all other sections. It is not automatically generated with tiles from the child pages of this section. Instead an accordion style page is created to offer an overview of all indicators and domains. Such a page will need to be manually updated every time a title or indicator is updated on each child page. 
+We think this makes sense as the model is a very different content type than the other pages. Displaying an overview on the landing pages would be nice.
 
 ## Individual pages
 The context must include only one paragraph to set the scene for these pages, and should appear right underneath the Indicator title without adding any "context" heading.
