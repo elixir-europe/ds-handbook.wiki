@@ -1,13 +1,14 @@
 # Guidance layouts
 Note: guidance has been picked as the correct naming for our handbook as it stands today. Guidelines imply a sepecific workflow, guidance reflects a more general advice. 
+The ETT ensures that the URL is not affected by the subfolders the pages live in. Hence, this strategy is scalable without damaging the previous permalinks.
 ## Landing page
 Guidance pages will not be grouped into different categories at this stage. This will only take place when the amount of pages increases to more than 20.
 
 ## Individual pages
 This page layout is based on its primary user persona (the junior data steward or soon-to-be one).
-The content on this page follows a heading + paragraph strcture for the main guidance. No cheatlists, checklist or any other actionable items should NOT be here. Those will be exposed as tiles undernath and as part of child pages (see tree structure).
+The content on this page follows a heading + paragraph strcture for the main guidance. Cheatlists, checklist or any other actionable items should NOT be here. Those will be exposed as tiles undernath and as part of child pages (see tree structure).
 
-- What to do now [child pages]
+- What to do now [child pages – actionable items]
 - What to read next [related guidance pages and case studies]
 - Where to level up [related maturity model indicators] (Aimed at user group 3)
 
@@ -33,8 +34,11 @@ The ETT ensures that the URL is not affected by the subfolders the pages live in
 
 ## Individual pages
 ### Top display (mandatory) 
+Who, When & Where
 What specific problem or gap triggered this initiative?
 Who/What was affected (e.g. lack of training, unclear roles, fragmented coordination, policy gap)?
+
+Note: need to create a layout template that allows for a higlight box containing this key information. 
 
 ### Headings
 
