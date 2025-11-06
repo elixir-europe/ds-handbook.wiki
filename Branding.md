@@ -1,11 +1,29 @@
 # Personality
+Stamping where we see the page: 
+## Personality attributes
+* more mass appeal than elite
+* middle ground between playful and serious
+* middle ground between conventional and rebel
 * friendly but an authority
+* rather young
+<img width="1300" height="590" alt="image" src="https://github.com/user-attachments/assets/51ae46a2-e498-4b49-88a9-552eaa148e3f" />
+
+## Design attributes
+* rather bright than pastel colors
+* dark and light colors
+* bold and light fonts
+* rather monochrome
+* rounded corners and edges
+* thin lines
+* inorganic / structured
+<img width="1216" height="284" alt="image" src="https://github.com/user-attachments/assets/1614e899-58b5-4b06-81fe-52c4da280d59" />
+(note that opposites of attributes are not paired)
 
 
 # Illustration Style
 * hand drawn
 * clean 
-* with color blobs
+* line drawing with color blobs (sharp edge, organic shape)
 * icons
     * Guidance: sign post
     * Case studies / user stories: camp fire
@@ -13,18 +31,34 @@
     * About: info on standart flag
 * main logo
     * logomark: book
-    * logo type: in caveat font 
+    * logo type: in caveat font
+* landing page
+    * combination of three main icons, connected with road
+    * added details (book, talk, more flags / levels)
+    * added line fattening for shading effect
 
 # Color Scheme
 * modern
 * greens with red accent color
     * matches icons story (outdoors)
     * dark green: 0A261C
+       * header box
+       * h1
+       * navigation bar links
     * neutral dark: 5DA684
     * neutral light: 8DF2B9
+       * h1 backlighting (opacity: ? %)
+       * Related pages block
     * accent red: D96248
+       * h3
+       * related page type indicator?
     * neutral grey: D8D6D3
+       * navigation bar
     * neutral white: EEEEEE
+       * body
+       * all "white" text
+    * black
+      * normal text
 
 
 # Fonts
@@ -33,12 +67,13 @@
 
 # Page look
 * angled corners (differeent from RDMkit even with same grid)
+    * except page links boxes?
 * no "on this site navigation float"
 
 ## Grid
 * same as RDMkit except bottom container / footer
    * bottom container: spans page, accent background color
        * Relationships / linking to other sections (i.e., G / CS / MM)
-   * footer: spans page, 
+   * footer: spans page, tagline
 * left navigation bar
-* 
+* dark header box with section (G, CS, MM, About) navigation buttons
