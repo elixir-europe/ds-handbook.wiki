@@ -1,5 +1,8 @@
+# DS Handbook Landing page
+- banner illustration incl the icons and a bit more visual candy
+
 # Guidance layouts
-Note: guidance has been picked as the correct naming for our handbook as it stands today. Guidelines imply a sepecific workflow, guidance reflects a more general advice. 
+**Note: guidance has been picked as the correct naming for our handbook** as it stands today. Guidelines imply a sepecific workflow, guidance reflects a more general advice. 
 The ETT ensures that the URL is not affected by the subfolders the pages live in. Hence, this strategy is scalable without damaging the previous permalinks.
 ## Landing page
 Guidance pages will not be grouped into different categories at this stage. This will only take place when the amount of pages increases to more than 20.
