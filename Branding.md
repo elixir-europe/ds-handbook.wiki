@@ -80,9 +80,24 @@ https://dr-code.ch/fuenf-varianten-um-online-texte-zu-highlighten/
 
 Use as: `<span class="color-highlight">TEXT</span>`
 
-* more versions
-    * https://alvarotrigo.com/blog/css-highlight-text/
+more versions: https://alvarotrigo.com/blog/css-highlight-text/
 
+      strong {
+        position: relative;
+      }
+
+      strong::before {
+        /* Highlight color */
+        background-color: #46b96c;
+        content: "";
+        position: absolute;
+        width: calc(100% + 4px);
+        height: 60%;
+        left: -2px;
+        bottom: 0;
+        z-index: -1;
+        transform: rotate(-2deg);
+      }
 
 # Page look
 * angled corners (differeent from RDMkit even with same grid)
