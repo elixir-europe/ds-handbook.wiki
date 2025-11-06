@@ -106,3 +106,12 @@ Note: we use the British English form for dashes. This is an N Dash for separati
 
 ## Brainstorming
 ![IMG_0153](https://github.com/user-attachments/assets/e940cb10-46e2-4bb2-b5d9-5048ec39ee3b)
+
+# About pages
+Unlike RDMkit we would like to have several about pages:
+- The DS Handbook: what is it and what are its sections (G, CS, MM)
+- The MM: What is it good for and how to use it (also used in the MM pages)
+- The way to contribute: provide guidance and stories via github
+- The Team: who we are, how this resource was created and how it is connected to the ecosystem (or The ecosystem as its own page)
+
+Landing page can then follow the same scheme as G and CS.
