@@ -68,7 +68,9 @@ Stamping where we see the page:
 * Caveat for specific/localized taglines, subtitles, quotes
 
 ## Highlights
-* "backlight" style: light color half sunken behind the text:
+* "backlight" style: light color half sunken behind the text: 
+
+https://dr-code.ch/fuenf-varianten-um-online-texte-zu-highlighten/
 
       .color-highlight {
           text-decoration: none;
@@ -77,6 +79,10 @@ Stamping where we see the page:
       }
 
 Use as: `<span class="color-highlight">TEXT</span>`
+
+* more versions
+    * https://alvarotrigo.com/blog/css-highlight-text/
+
 
 # Page look
 * angled corners (differeent from RDMkit even with same grid)
