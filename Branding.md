@@ -67,6 +67,17 @@ Stamping where we see the page:
 * Inter for headings & body
 * Caveat for specific/localized taglines, subtitles, quotes
 
+## Highlights
+* "backlight" style: light color half sunken behind the text:
+
+      .color-highlight {
+          text-decoration: none;
+          box-shadow: inset 0 -.5em 0 rgba(89,177,75,0.75);
+          color: inherit;
+      }
+
+Use as: `<span class="color-highlight">TEXT</span>`
+
 # Page look
 * angled corners (differeent from RDMkit even with same grid)
     * except page links boxes?
