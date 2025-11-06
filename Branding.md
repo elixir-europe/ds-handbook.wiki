@@ -6,7 +6,7 @@ Stamping where we see the page:
 * middle ground between conventional and rebel
 * friendly but an authority
 * rather young
-<img width="1300" height="590" alt="image" src="https://github.com/user-attachments/assets/51ae46a2-e498-4b49-88a9-552eaa148e3f" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/51ae46a2-e498-4b49-88a9-552eaa148e3f" />
 
 ## Design attributes
 * rather bright than pastel colors
@@ -16,7 +16,7 @@ Stamping where we see the page:
 * rounded corners and edges
 * thin lines
 * inorganic / structured
-<img width="1216" height="284" alt="image" src="https://github.com/user-attachments/assets/1614e899-58b5-4b06-81fe-52c4da280d59" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/1614e899-58b5-4b06-81fe-52c4da280d59" />
 (note that opposites of attributes are not paired)
 
 
@@ -41,24 +41,26 @@ Stamping where we see the page:
 * modern
 * greens with red accent color
     * matches icons story (outdoors)
-    * dark green: 0A261C
+    * neutral darkest: 0A261C
        * header box
        * h1
        * navigation bar links
     * neutral dark: 5DA684
-    * neutral light: 8DF2B9
+    * neutral: 8DF2B9
        * h1 backlighting (opacity: ? %)
        * Related pages block
     * accent red: D96248
        * h3
        * related page type indicator?
-    * neutral grey: D8D6D3
+    * neutral light: D8D6D3
        * navigation bar
-    * neutral white: EEEEEE
+    * neutral lightest: EEEEEE
        * body
        * all "white" text
     * black
       * normal text
+
+<img width="241" height="222" alt="image" src="https://github.com/user-attachments/assets/c3631df8-9b8d-4b92-9ac9-b94141a036ca" />
 
 
 # Fonts
