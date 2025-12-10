@@ -42,7 +42,7 @@ Was this a new initiative or based on existing work?
 How were users or stakeholders engaged?*
 
 
-## Challenges & enablers (mandatory)
+## Challenges & enablers (optional)
 *What barriers or difficulties emerged (technical, cultural, organisational)?  
 What factors enabled progress or success (leadership support, policies, communities)?*
 
@@ -52,10 +52,6 @@ What factors enabled progress or success (leadership support, policies, communit
 *When did the work start? Is it ongoing?  
 Include key phases if relevant.*
 
-
-## Approach (mandatory)
-Prompts:
-What steps were taken to address the challenge? Who led and supported it (institutions, networks, funders)? Which tools, frameworks, or communities were used (e.g. RDMkit, ELIXIR platforms, EOSC initiatives)? Was this a new initiative or built upon existing work?
 
 ## Outcomes, evidence & impact (optional but encouraged)
 *What changed as a result of this work?  
