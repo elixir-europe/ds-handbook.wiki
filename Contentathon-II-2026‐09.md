@@ -114,6 +114,9 @@ Fix the mechanism, not the 9 pages: generate the level headings from the model, 
 
 ## Track A: model and page sync
 
+
+![alt](<img width="204" height="150" alt="ds-handbook-mm-architecture" src="https://github.com/user-attachments/assets/b2174330-07a5-4df5-8d81-3fb3e6e15dfe" />)
+
 > Repos: `ds-handbook` + `rdm-maturity-model` · [#113](https://github.com/elixir-europe/ds-handbook/issues/113), [#49](https://github.com/elixir-europe/ds-handbook/issues/49), MM [#11](https://github.com/elixir-europe/rdm-maturity-model/issues/11)
 
 ```
