@@ -216,7 +216,7 @@ mm-*.md → hand-typed '## Level N –' → drift
 - **Fill in one description**
   `pages/guidance/g-support-rdm-training.md` still has `description: How to ` in its frontmatter.
 - **Add two sidebar entries**
-  `g-support-rdm-training` and `g-legal-elsi` are missing from `_data/sidebars/guidance.yml`. => PR [#156]
+  `g-support-rdm-training` and `g-legal-elsi` are missing from `_data/sidebars/guidance.yml`. => PR [#156](https://github.com/elixir-europe/ds-handbook/pull/156)
 - **[#143](https://github.com/elixir-europe/ds-handbook/issues/143) fix CODEOWNERS**
   Drop `@martin-nc`, and add owners for the content directories — today only `/assets` and `/_sass` have any.
 - **[#140](https://github.com/elixir-europe/ds-handbook/issues/140) add the PR template**
