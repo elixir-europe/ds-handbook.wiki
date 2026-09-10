@@ -258,12 +258,12 @@ mm-*.md → hand-typed '## Level N –' → drift
 
 *Under 15 minutes each. 1 of 7 merged, 2 more sitting in open PRs.*
 
-- [ ] **[#142](https://github.com/elixir-europe/ds-handbook/issues/142) swap one dead URL**
-  `pages/about/style-guide.md:12` still links `commission.europa.eu/system/files/2023-01/styleguide_english_dgt_en.pdf`, which 403s. `https://ec.europa.eu/info/sites/default/files/styleguide_english_dgt_en.pdf` returns 200.
+- [x] **[#142](https://github.com/elixir-europe/ds-handbook/issues/142) swap one dead URL**
+  `pages/about/style-guide.md:12` still links `commission.europa.eu/system/files/2023-01/styleguide_english_dgt_en.pdf`, which 403s. `https://ec.europa.eu/info/sites/default/files/styleguide_english_dgt_en.pdf` returns 200. https://github.com/elixir-europe/ds-handbook/pull/163 
 - [ ] **[#113](https://github.com/elixir-europe/ds-handbook/issues/113) change one word**
-  `mm-support-network` L3 still reads "Established network participation"; the model still says "Minimal network participation". Change one or the other — but pick one.
+  `mm-support-network` L3 still reads "Established network participation"; the model still says "Minimal network participation". Change one or the other — but pick one. UPDATE: comment added to the Issue
 - [ ] **Fill in one description**
-  `pages/guidance/g-support-rdm-training.md` still has `description: How to ` in its frontmatter.
+  `pages/guidance/g-support-rdm-training.md` still has `description: How to ` in its frontmatter. UPDATE: Added Issue https://github.com/elixir-europe/ds-handbook/issues/165 and tagged original authors
 - [ ] **Add two sidebar entries** — written, unmerged
   `g-support-rdm-training` and `g-legal-elsi` are still missing from `_data/sidebars/guidance.yml`. PR [#155](https://github.com/elixir-europe/ds-handbook/pull/155) (@dhuzard) does it; PR [#156](https://github.com/elixir-europe/ds-handbook/pull/156) was the same fix and has been closed as a duplicate.
 - [ ] **[#143](https://github.com/elixir-europe/ds-handbook/issues/143) fix CODEOWNERS**
