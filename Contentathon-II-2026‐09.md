@@ -267,7 +267,7 @@ mm-*.md → hand-typed '## Level N –' → drift
 - [ ] **Add two sidebar entries** — written, unmerged
   `g-support-rdm-training` and `g-legal-elsi` are still missing from `_data/sidebars/guidance.yml`. PR [#155](https://github.com/elixir-europe/ds-handbook/pull/155) (@dhuzard) does it; PR [#156](https://github.com/elixir-europe/ds-handbook/pull/156) was the same fix and has been closed as a duplicate.
 - [ ] **[#143](https://github.com/elixir-europe/ds-handbook/issues/143) fix CODEOWNERS**
-  `CODEOWNERS` is unchanged — `@martin-nc` still there, still only `/assets` and `/_sass` have owners.
+  `CODEOWNERS` is unchanged — `@martin-nc` still there, still only `/assets` and `/_sass` have owners. UPDATE: partially solved with https://github.com/elixir-europe/ds-handbook/pull/167. We need to actually discuss at editorial board level who should own what.
 - [x] **[#140](https://github.com/elixir-europe/ds-handbook/issues/140) add the PR template** — merged as PR [#152](https://github.com/elixir-europe/ds-handbook/pull/152)
   - [ ] but it landed at `.github/ISSUE_TEMPLATE/PULL_REQUEST_TEMPLATE.md`. GitHub only reads pull request templates from the repository root, `docs/`, or `.github/` — not from `.github/ISSUE_TEMPLATE/`. Move the file to `.github/PULL_REQUEST_TEMPLATE.md`, open a throwaway PR to confirm it pre-fills, then close [#140](https://github.com/elixir-europe/ds-handbook/issues/140)
 - [ ] **Delete one stray file** — written, unmerged
