@@ -1,12 +1,10 @@
 # DS Handbook Hackathon II 2026-09 — Technical Track 
 
-**28 open issues · 6 open PRs · every issue checked against the code**
+**Updated 2026-09-10, the morning after the hackathon day.** Every box below was re-checked against `origin/main` in both repos, the issue and PR trackers, and the files themselves. `- [x]` means the issue is closed *and* the change is in the code; where the two disagree, the box stays unticked and the discrepancy is spelled out.
 
 Repos: [`ds-handbook`](https://github.com/elixir-europe/ds-handbook) · [`rdm-maturity-model`](https://github.com/elixir-europe/rdm-maturity-model)
 
-Every claim on this page was checked against the two repositories on 2026-09-09 — file contents, workflow run history, git log, and live HTTP checks on the external links. Where an issue's own text is out of date, the verified state is given instead.
-
-Two things landed while this page was being written, and are already reflected below: [#27](https://github.com/elixir-europe/ds-handbook/issues/27) was closed by @sitjart, and [#149](https://github.com/elixir-europe/ds-handbook/pull/149) was merged.
+The original page was written on 2026-09-09 against the state of the repos that morning. It has not been rewritten — only marked up.
 
 Companion material in the handbook repo:
 
@@ -15,6 +13,7 @@ Companion material in the handbook repo:
 
 ## Contents
 
+- [What landed on 9 September](#what-landed-on-9-september)
 - [What is on the table](#what-is-on-the-table)
 - [Tracks at a glance](#tracks-at-a-glance)
 - [Root cause: one truth, two renderings](#root-cause-one-truth-two-renderings)
@@ -30,25 +29,61 @@ Companion material in the handbook repo:
 
 ---
 
+## What landed on 9 September
+
+*10 PRs merged across the two repos, 3 issues closed, 6 PRs opened and still waiting.*
+
+**Merged in `ds-handbook`**
+
+- [x] [#141](https://github.com/elixir-europe/ds-handbook/pull/141) `CITATION.cff` — was the draft blocking all of Track C; `CITATION.cff` is on `main`
+- [x] [#152](https://github.com/elixir-europe/ds-handbook/pull/152) PR template — file landed at `.github/ISSUE_TEMPLATE/PULL_REQUEST_TEMPLATE.md`; see [#140](https://github.com/elixir-europe/ds-handbook/issues/140) in Track F, it needs moving
+- [x] [#147](https://github.com/elixir-europe/ds-handbook/pull/147) `CONTRIBUTORS.yaml`
+- [x] [#149](https://github.com/elixir-europe/ds-handbook/pull/149) and [#153](https://github.com/elixir-europe/ds-handbook/pull/153) National Data Support Network in Finland, then renamed to `Data-Support-Network-Finland.md`
+
+**Merged in `rdm-maturity-model`** — the whole repo was tidied in one sitting
+
+- [x] [#16](https://github.com/elixir-europe/rdm-maturity-model/pull/16) `.gitignore` for Python, OS and editor artefacts
+- [x] [#17](https://github.com/elixir-europe/rdm-maturity-model/pull/17) fixed the broken `weights` arrays in the Legal and governance indicators
+- [x] [#18](https://github.com/elixir-europe/rdm-maturity-model/pull/18) stale domain names fixed, README version now read from the JSON
+- [x] [#19](https://github.com/elixir-europe/rdm-maturity-model/pull/19) **a JSON schema and a CI validation workflow** — `_data/maturity_model.schema.json`, `scripts/validate_model.py`, `.github/workflows/validate-model.yml`
+- [x] [#21](https://github.com/elixir-europe/rdm-maturity-model/pull/21) README now points at the DSW Registry
+
+**Issues closed**
+
+- [x] `ds-handbook` [#22](https://github.com/elixir-europe/ds-handbook/issues/22) RDM Training page — closed, but two of its follow-ups are still in the tree, see Track D
+- [x] `ds-handbook` [#27](https://github.com/elixir-europe/ds-handbook/issues/27) implement changes on scss
+- [x] MM [#11](https://github.com/elixir-europe/rdm-maturity-model/issues/11) deprecate Google Sheet — closed with both boxes ticked, but the YAML it promises to delete is still on `main`; the deletion is PR [#20](https://github.com/elixir-europe/rdm-maturity-model/pull/20), still open
+
+**New and unresolved**
+
+- [ ] The `_external/rdm-maturity-model` submodule in `ds-handbook` is pinned at `122e52e` — **15 commits behind** MM `main`. None of yesterday's model fixes ([#17](https://github.com/elixir-europe/rdm-maturity-model/pull/17), [#19](https://github.com/elixir-europe/rdm-maturity-model/pull/19)) are on the site. One-line fix, and it should be the first thing done today
+- [ ] Six PRs opened yesterday are still open: `ds-handbook` [#154](https://github.com/elixir-europe/ds-handbook/pull/154), [#155](https://github.com/elixir-europe/ds-handbook/pull/155), [#159](https://github.com/elixir-europe/ds-handbook/pull/159), [#160](https://github.com/elixir-europe/ds-handbook/pull/160), [#161](https://github.com/elixir-europe/ds-handbook/pull/161) and MM [#20](https://github.com/elixir-europe/rdm-maturity-model/pull/20)
+- [ ] Two new issues: [#157](https://github.com/elixir-europe/ds-handbook/issues/157) pull quote rendering, [#158](https://github.com/elixir-europe/ds-handbook/issues/158) accessibility
+
+---
+
 ## What is on the table
 
-*State of both trackers, and what the code says about it.*
+*State of both trackers, and what the code says about it. Counts refreshed 2026-09-10.*
 
 | Repo | Open issues | Open PRs | Unlabelled issues |
 |---|---|---|---|
-| `ds-handbook` | 22 | 4 | 7 |
-| `rdm-maturity-model` | 6 | 2 | 6 |
+| `ds-handbook` | 23 *(was 22)* | 7 *(was 4)* | 7 |
+| `rdm-maturity-model` | 5 *(was 6)* | 3 *(was 2)* | 5 |
+
+Open issues went **up**, not down: two closed, two opened. The day's output was PRs, and five of them are still waiting for a reviewer.
 
 ### Headline findings
 
-| | |
+| | Status |
 |---|---|
-| **9 of 25** | indicator pages have drifted from the model JSON |
-| **2** | CI workflows call Python scripts that were deleted |
-| **0** | git tags and 0 releases in either repo |
-| **0** | registry annotations in the tool and resource list |
+| **9 of 25** indicator pages drifted from the model JSON | ❌ unchanged — no page edited, no check added |
+| **2** CI workflows call Python scripts that were deleted | ❌ unchanged — both still on `main`, `var/conversions.py` still absent |
+| **0** git tags and 0 releases in either repo | ❌ unchanged — still 0 and 0 |
+| **0** registry annotations in the tool and resource list | ❌ unchanged — still 0 in `_data/tool_and_resource_list.yml` |
+| The model itself now has a schema and CI validation | ✅ new — MM [#19](https://github.com/elixir-europe/rdm-maturity-model/pull/19) |
 
-Good news: hackathon I's Track A is done — domain descriptions landed ([#138](https://github.com/elixir-europe/ds-handbook/pull/138)), no "coming soon" is left, and `g-support-guidelines` is now a real page.
+Good news from hackathon I still holds: domain descriptions landed ([#138](https://github.com/elixir-europe/ds-handbook/pull/138)), no "coming soon" is left, and `g-support-guidelines` is a real page.
 
 ---
 
@@ -56,14 +91,14 @@ Good news: hackathon I's Track A is done — domain descriptions landed ([#138](
 
 *A–C technical · D content · E decisions · F warm-ups*
 
-| Track | Theme | Where |
-|---|---|---|
-| **A** | Model ↔ page sync | both repos · [#113](https://github.com/elixir-europe/ds-handbook/issues/113), [#49](https://github.com/elixir-europe/ds-handbook/issues/49), MM [#11](https://github.com/elixir-europe/rdm-maturity-model/issues/11) |
-| **B** | Revive the dead CI | `ds-handbook` · [#144](https://github.com/elixir-europe/ds-handbook/issues/144), [#146](https://github.com/elixir-europe/ds-handbook/issues/146) |
-| **C** | Release, DOI & dissemination | both repos · [#145](https://github.com/elixir-europe/ds-handbook/issues/145), MM [#3](https://github.com/elixir-europe/rdm-maturity-model/issues/3)/[#5](https://github.com/elixir-europe/rdm-maturity-model/issues/5)/[#6](https://github.com/elixir-europe/rdm-maturity-model/issues/6) |
-| **D** | Content merges & gaps | `ds-handbook` · [#83](https://github.com/elixir-europe/ds-handbook/issues/83), [#22](https://github.com/elixir-europe/ds-handbook/issues/22), [#40](https://github.com/elixir-europe/ds-handbook/issues/40), [#25](https://github.com/elixir-europe/ds-handbook/issues/25)/[#33](https://github.com/elixir-europe/ds-handbook/issues/33)/[#34](https://github.com/elixir-europe/ds-handbook/issues/34)/[#35](https://github.com/elixir-europe/ds-handbook/issues/35) |
-| **E** | Design & style decisions | `ds-handbook` · [#136](https://github.com/elixir-europe/ds-handbook/issues/136), [#137](https://github.com/elixir-europe/ds-handbook/issues/137), [#132](https://github.com/elixir-europe/ds-handbook/issues/132), [#150](https://github.com/elixir-europe/ds-handbook/issues/150), [#27](https://github.com/elixir-europe/ds-handbook/issues/27) |
-| **F** | Quick wins | under 15 minutes each · 7 fixes |
+| Track | Theme | Moved on 9 Sep? | Where |
+|---|---|---|---|
+| **A** | Model ↔ page sync | Partly — MM side validated, handbook side untouched | both repos · [#113](https://github.com/elixir-europe/ds-handbook/issues/113), [#49](https://github.com/elixir-europe/ds-handbook/issues/49), MM [#11](https://github.com/elixir-europe/rdm-maturity-model/issues/11) |
+| **B** | Revive the dead CI | No — link checker is in PR [#160](https://github.com/elixir-europe/ds-handbook/pull/160), unmerged | `ds-handbook` · [#144](https://github.com/elixir-europe/ds-handbook/issues/144), [#146](https://github.com/elixir-europe/ds-handbook/issues/146) |
+| **C** | Release, DOI & dissemination | Partly — `CITATION.cff` merged, still 0 tags | both repos · [#145](https://github.com/elixir-europe/ds-handbook/issues/145), MM [#3](https://github.com/elixir-europe/rdm-maturity-model/issues/3)/[#5](https://github.com/elixir-europe/rdm-maturity-model/issues/5)/[#6](https://github.com/elixir-europe/rdm-maturity-model/issues/6) |
+| **D** | Content merges & gaps | Barely — [#22](https://github.com/elixir-europe/ds-handbook/issues/22) closed, its two fixes not merged | `ds-handbook` · [#83](https://github.com/elixir-europe/ds-handbook/issues/83), [#22](https://github.com/elixir-europe/ds-handbook/issues/22), [#40](https://github.com/elixir-europe/ds-handbook/issues/40), [#25](https://github.com/elixir-europe/ds-handbook/issues/25)/[#33](https://github.com/elixir-europe/ds-handbook/issues/33)/[#34](https://github.com/elixir-europe/ds-handbook/issues/34)/[#35](https://github.com/elixir-europe/ds-handbook/issues/35) |
+| **E** | Design & style decisions | Only [#27](https://github.com/elixir-europe/ds-handbook/issues/27); two new issues opened | `ds-handbook` · [#136](https://github.com/elixir-europe/ds-handbook/issues/136), [#137](https://github.com/elixir-europe/ds-handbook/issues/137), [#132](https://github.com/elixir-europe/ds-handbook/issues/132), [#150](https://github.com/elixir-europe/ds-handbook/issues/150), [#157](https://github.com/elixir-europe/ds-handbook/issues/157), [#158](https://github.com/elixir-europe/ds-handbook/issues/158) |
+| **F** | Quick wins | 1 of 7 merged, 2 sitting in open PRs | under 15 minutes each · 7 fixes |
 
 ---
 
@@ -91,22 +126,27 @@ HAND-MAINTAINED, UNCHECKED
 
 Fix the mechanism, not the 9 pages: generate the level headings from the model, or add a CI check that diffs them. Titles are deliberately shortened — give the model a `shortTitle` field.
 
+- [ ] **Still true on 2026-09-10.** MM [#19](https://github.com/elixir-europe/rdm-maturity-model/pull/19) added a validator for the model's *own* shape, which is a real step, but nothing yet compares the 25 handbook pages against it.
+- [ ] The YAML/JSON key clash is fixed in PR MM [#20](https://github.com/elixir-europe/rdm-maturity-model/pull/20), not on `main`. `_data/maturity_model.yaml` is still there and still collides.
+
 ---
 
 ## Drift detail: 9 of 25 indicator pages
 
-*Page heading vs `maturityLevels` in `maturity_model.json`.*
+*Page heading vs `maturityLevels` in `maturity_model.json`. Re-run on 2026-09-10 — **no page has been edited**, every row below still stands.*
 
-| Page | Divergence | Ref |
-|---|---|---|
-| `mm-support-network` | L3 page "Established" vs model "**Minimal** network participation" | [#113](https://github.com/elixir-europe/ds-handbook/issues/113) |
-| `mm-strategy-defined` | L3 and L4 headings carry extra text absent from the model | |
-| `mm-data-publication` | L4 text differs; mixed `–` / `-` separators | |
-| `mm-data-standards-documentation` | L1 text differs; mixed `:` / `–` separators | |
-| `mm-strategy-goals-kpis` | uses `-` where the others use `–` | |
-| `mm-data-resources` | uses escaped `\-` | |
-| `mm-strategy-funding` | `##  Level` — double space | |
-| `mm-legal-ethics` · `mm-strategy-personnel` · `mm-strategy-policy-adherence` | shortened titles — looks deliberate, but has no home in the model | |
+| Page | Divergence | Fixed? | Ref |
+|---|---|---|---|
+| `mm-support-network` | L3 page "Established" vs model "**Minimal** network participation" | [ ] | [#113](https://github.com/elixir-europe/ds-handbook/issues/113) |
+| `mm-strategy-defined` | L3 and L4 headings carry extra text absent from the model | [ ] | |
+| `mm-data-publication` | L4 text differs; mixed `–` / `-` separators | [ ] | |
+| `mm-data-standards-documentation` | L1 text differs; mixed `:` / `–` separators | [ ] | |
+| `mm-strategy-goals-kpis` | uses `-` where the others use `–` | [ ] | |
+| `mm-data-resources` | uses escaped `\-` | [ ] | |
+| `mm-strategy-funding` | `##  Level` — double space | [ ] | |
+| `mm-legal-ethics` · `mm-strategy-personnel` · `mm-strategy-policy-adherence` | shortened titles — looks deliberate, but has no home in the model | [ ] | |
+
+Two more surfaced when the check was re-run against MM `main`, both from the *model* side rather than the pages: `mm-legal-framework` L3 ("personel" in the model, "personnel" on the page) and `mm-strategy-personnel` L2 ("has" vs "have"). Both are typo-level and belong in the model.
 
 **[#49](https://github.com/elixir-europe/ds-handbook/issues/49) is partly done:** subdomains are gone and numbering is flat `1.1`–`4.8`. Still open — `2.2` says "IT security" not "Information security", and `3.3` has "(e.g. …)" inside the title.
 
@@ -124,16 +164,18 @@ maturity_model.json → site.data.shared.maturity_model → overview table
 mm-*.md → hand-typed '## Level N –' → drift
 ```
 
-- The overview page renders level names from the model JSON; the 25 indicator pages retype them by hand
-  - nothing checks the two against each other, so 9 pages have drifted (see the section above)
-- `_data/shared` is a symlink into the submodule, which holds `maturity_model.json` **and** `.yaml`
+- [ ] The overview page renders level names from the model JSON; the 25 indicator pages retype them by hand
+  - nothing checks the two against each other, so 9 pages have drifted (see the section above) — **still nothing, as of 2026-09-10**
+- [ ] `_data/shared` is a symlink into the submodule, which holds `maturity_model.json` **and** `.yaml`
   - both map to `site.data.shared.maturity_model` — one silently overwrites the other
-- JSON is the real source: the MM repo CI generates the YAML from it on every push to `main`
-  - move the YAML out of `_data/`, or ship it only as a release artefact (MM [#11](https://github.com/elixir-europe/rdm-maturity-model/issues/11))
-- [#49](https://github.com/elixir-europe/ds-handbook/issues/49): subdomains are gone, numbering is flat `1.1`–`4.8` — close those items, keep the wording ones
-- The model has no `shortTitle` field, so 5 pages shorten long indicator titles by hand
+  - the fix is written and open as MM PR [#20](https://github.com/elixir-europe/rdm-maturity-model/pull/20) — merge it and this one closes
+- [x] MM [#11](https://github.com/elixir-europe/rdm-maturity-model/issues/11) closed on 2026-09-09 — but read it with the box above: the issue is closed while the YAML is still on `main`
+- [ ] **Bump the submodule.** `ds-handbook` pins MM at `122e52e`, 15 commits back. Yesterday's model fixes are not on the site
+- [ ] [#49](https://github.com/elixir-europe/ds-handbook/issues/49): subdomains are gone, numbering is flat `1.1`–`4.8` — close those items, keep the wording ones
+- [ ] The model has no `shortTitle` field, so 5 pages shorten long indicator titles by hand
+- [x] The model now validates itself in CI — schema + `scripts/validate_model.py` + `validate-model.yml`, merged as MM [#19](https://github.com/elixir-europe/rdm-maturity-model/pull/19). Extend *this* workflow rather than writing a second one
 
-**Deliverable:** a CI check that diffs page headings against the model — turns 3 issues into a regression test.
+**Deliverable:** a CI check that diffs page headings against the model — turns 3 issues into a regression test. **Not done.** The hook to hang it on now exists.
 
 ---
 
@@ -141,18 +183,19 @@ mm-*.md → hand-typed '## Level N –' → drift
 
 > Repo: `ds-handbook` · [#144](https://github.com/elixir-europe/ds-handbook/issues/144), [#146](https://github.com/elixir-europe/ds-handbook/issues/146)
 
-> **0** `registry:` annotations in `_data/tool_and_resource_list.yml` — the machinery to add them existed and was deleted.
+> **0** `registry:` annotations in `_data/tool_and_resource_list.yml` — the machinery to add them existed and was deleted. **Re-checked 2026-09-10: still 0.**
 
-- `list_conversion.yml` and `list_validation.yml` both call `var/conversions.py` + `var/dsw_integration.py`
+- [ ] `list_conversion.yml` and `list_validation.yml` both call `var/conversions.py` + `var/dsw_integration.py`
   - both scripts were deleted in `7cac707` ("fix navigation") — collateral of a page restructure
-- `list_validation.yml` triggers on `pull_request` to `master`, but the default branch is `main` — it has never run
-- `list_conversion.yml` is `disabled_inactivity`; its `create-pull-request` still targets `base: master`
-  - the last 200 workflow runs are all "Jekyll site CI"; the repo advertises validation it does not perform
-- `FAIRSHARING_USERNAME` / `PASSWORD` secrets are still wired in, and `conversions.py --reg` was exactly [#144](https://github.com/elixir-europe/ds-handbook/issues/144)
+  - both workflows are still on `main`; `var/` still holds only `country_list.py`, `github_traffic.py` and a markdown note
+- [ ] `list_validation.yml` triggers on `pull_request` to `master`, but the default branch is `main` — it has never run
+- [ ] `list_conversion.yml` is `disabled_inactivity`; its `create-pull-request` still targets `base: master`
+  - the repo advertises validation it does not perform
+- [ ] `FAIRSHARING_USERNAME` / `PASSWORD` secrets are still wired in, and `conversions.py --reg` was exactly [#144](https://github.com/elixir-europe/ds-handbook/issues/144)
   - decide: restore the script from `1535e81`, or delete both workflows and write the check fresh
-- [#146](https://github.com/elixir-europe/ds-handbook/issues/146): add a link checker ([RDMkit's `link-check.yml`](https://github.com/elixir-europe/rdmkit/blob/master/.github/workflows/link-check.yml) is a working starting point)
+- [ ] [#146](https://github.com/elixir-europe/ds-handbook/issues/146): add a link checker — **written, not merged.** @toniher opened PR [#160](https://github.com/elixir-europe/ds-handbook/pull/160) at 15:51 yesterday. Reviewing it is the fastest way to tick this box
 
-**Deliverable:** one honest workflow. Indicator-page coverage + frontmatter completeness + link check.
+**Deliverable:** one honest workflow. Indicator-page coverage + frontmatter completeness + link check. **One third of it is sitting in an open PR.**
 
 ---
 
@@ -162,15 +205,15 @@ mm-*.md → hand-typed '## Level N –' → drift
 
 > **Agree the chain once:** tag → GitHub release → Zenodo DOI → DSW KM → submodule bump in `ds-handbook`
 
-- 0 git tags and 0 GitHub releases in either repo — so no version has a DOI
-- The MM version lives only inside the JSON and the README (`1.2.1`, released 2025-12-15)
-- Already done and worth reusing: MM JSON on [Zenodo](https://zenodo.org/records/18172336) (record 18172336), KM in the [DSW registry](https://registry.ds-wizard.org/knowledge-models/datarex:RDM-MM:0.1.2) (`datarex:RDM-MM:0.1.2`)
-- PR [#141](https://github.com/elixir-europe/ds-handbook/pull/141) (`CITATION.cff`) is still a draft — it is the prerequisite for the Zenodo integration
-- MM [#3](https://github.com/elixir-europe/rdm-maturity-model/issues/3) (authoring guide) has PR [#15](https://github.com/elixir-europe/rdm-maturity-model/pull/15) open; MM [#6](https://github.com/elixir-europe/rdm-maturity-model/issues/6) (DSW KM) has PR [#14](https://github.com/elixir-europe/rdm-maturity-model/pull/14) open — both need a review, not new work
-- Bug in the MM conversion workflow: `exit 0` ends only that step, so the commit step still runs
-  - it would fail on "nothing to commit"; needs an `if:` guard on the commit step
+- [ ] 0 git tags and 0 GitHub releases in either repo — so no version has a DOI. **Re-checked 2026-09-10: still 0 tags, 0 releases, both repos**
+- [ ] The MM version lives only inside the JSON and the README — the README at least now reads it from the JSON instead of hard-coding it (MM [#18](https://github.com/elixir-europe/rdm-maturity-model/pull/18))
+- [x] Already done and worth reusing: MM JSON on [Zenodo](https://zenodo.org/records/18172336) (record 18172336), KM in the [DSW registry](https://registry.ds-wizard.org/knowledge-models/datarex:RDM-MM:0.1.2) (`datarex:RDM-MM:0.1.2`), and the README now links the registry (MM [#21](https://github.com/elixir-europe/rdm-maturity-model/pull/21))
+- [x] PR [#141](https://github.com/elixir-europe/ds-handbook/pull/141) (`CITATION.cff`) **merged 2026-09-09.** The Zenodo integration is no longer blocked
+- [ ] MM [#3](https://github.com/elixir-europe/rdm-maturity-model/issues/3) (authoring guide) has PR [#15](https://github.com/elixir-europe/rdm-maturity-model/pull/15) open; MM [#6](https://github.com/elixir-europe/rdm-maturity-model/issues/6) (DSW KM) has PR [#14](https://github.com/elixir-europe/rdm-maturity-model/pull/14) open — both still open, both still need a review, not new work
+- [ ] Bug in the MM conversion workflow: `exit 0` ends only that step, so the commit step still runs
+  - still unguarded in `convert-json-to-yaml.yml`. If MM [#20](https://github.com/elixir-europe/rdm-maturity-model/pull/20) is merged the whole workflow goes away and the bug with it
 
-**Deliverable:** a written release checklist in the MM repo, plus `v1.2.1` tagged retroactively.
+**Deliverable:** a written release checklist in the MM repo, plus `v1.2.1` tagged retroactively. **Neither done** — but the prerequisite (`CITATION.cff`) is now in place, so tagging is unblocked.
 
 ---
 
@@ -178,82 +221,91 @@ mm-*.md → hand-typed '## Level N –' → drift
 
 > Repo: `ds-handbook` · [#83](https://github.com/elixir-europe/ds-handbook/issues/83), [#22](https://github.com/elixir-europe/ds-handbook/issues/22), [#40](https://github.com/elixir-europe/ds-handbook/issues/40), [#25](https://github.com/elixir-europe/ds-handbook/issues/25)/[#33](https://github.com/elixir-europe/ds-handbook/issues/33)/[#34](https://github.com/elixir-europe/ds-handbook/issues/34)/[#35](https://github.com/elixir-europe/ds-handbook/issues/35)
 
-- [#83](https://github.com/elixir-europe/ds-handbook/issues/83) is live on the site: `g-legal-framework.md` publishes `## Guidelines (from google-doc)` **AND** `(from git)`
-  - the only page left with that marker — highest-priority content merge
-- [#22](https://github.com/elixir-europe/ds-handbook/issues/22) the RDM training page exists (723 words) but its description is still the placeholder "How to "
-  - and it is missing from `_data/sidebars/guidance.yml`, as is `g-legal-elsi` (10 pages exist, 8 are listed)
-- [#40](https://github.com/elixir-europe/ds-handbook/issues/40) indicator pages and the support + legal guidance are done; strategy has only 1 guidance page
+- [ ] [#83](https://github.com/elixir-europe/ds-handbook/issues/83) is live on the site: `g-legal-framework.md` publishes `## Guidelines (from google-doc)` **AND** `(from git)`
+  - **still live on 2026-09-10**, still the only page with that marker — highest-priority content merge, and it did not get touched yesterday
+- [x] [#22](https://github.com/elixir-europe/ds-handbook/issues/22) closed 2026-09-09 — the page itself is fine. Its two loose ends are not:
+  - [ ] `pages/guidance/g-support-rdm-training.md` still carries `description: How to ` — the placeholder is unchanged
+  - [ ] `g-support-rdm-training` and `g-legal-elsi` are still missing from `_data/sidebars/guidance.yml` (10 pages exist, 8 listed). Fix is open as PR [#155](https://github.com/elixir-europe/ds-handbook/pull/155)
+- [ ] [#40](https://github.com/elixir-europe/ds-handbook/issues/40) indicator pages and the support + legal guidance are done; strategy has only 1 guidance page
   - re-scope the issue down to the strategy pages instead of leaving it open as written
-- [#35](https://github.com/elixir-europe/ds-handbook/issues/35) three stubs are parked (`_contact`, `_media_kit`, `_news`) — underscore-excluded, unlinked, so nothing is broken
-- Cross-linking from hackathon I is still open: only 2 real pages use `related_pages`
+- [ ] [#35](https://github.com/elixir-europe/ds-handbook/issues/35) three stubs are parked (`_contact`, `_media_kit`, `_news`) — underscore-excluded, unlinked, so nothing is broken
+- [ ] Cross-linking from hackathon I is still open: only 2 real pages use `related_pages`
+- [ ] New content in flight: PR [#159](https://github.com/elixir-europe/ds-handbook/pull/159) (Finland case study) and PR [#161](https://github.com/elixir-europe/ds-handbook/pull/161) (campfire about NDSN) both opened and unreviewed
 
-**Deliverable:** [#83](https://github.com/elixir-europe/ds-handbook/issues/83) merged into one set of guidelines; two sidebar entries; one real description.
+**Deliverable:** [#83](https://github.com/elixir-europe/ds-handbook/issues/83) merged into one set of guidelines; two sidebar entries; one real description. **Zero of three delivered** — two are one merge away.
 
 ---
 
 ## Track E: design and style decisions
 
-> Repo: `ds-handbook` · [#136](https://github.com/elixir-europe/ds-handbook/issues/136), [#137](https://github.com/elixir-europe/ds-handbook/issues/137), [#132](https://github.com/elixir-europe/ds-handbook/issues/132), [#150](https://github.com/elixir-europe/ds-handbook/issues/150), [#27](https://github.com/elixir-europe/ds-handbook/issues/27)
+> Repo: `ds-handbook` · [#136](https://github.com/elixir-europe/ds-handbook/issues/136), [#137](https://github.com/elixir-europe/ds-handbook/issues/137), [#132](https://github.com/elixir-europe/ds-handbook/issues/132), [#150](https://github.com/elixir-europe/ds-handbook/issues/150), [#157](https://github.com/elixir-europe/ds-handbook/issues/157), [#158](https://github.com/elixir-europe/ds-handbook/issues/158)
 
-- [#136](https://github.com/elixir-europe/ds-handbook/issues/136) there is no favicon file anywhere in the repo — the `elixir-toolkit-theme` default is being served
-- [#137](https://github.com/elixir-europe/ds-handbook/issues/137) the magpie is mid-flight: 129 uncommitted lines in `assets/img/magpie-dark.svg` right now
-- [#132](https://github.com/elixir-europe/ds-handbook/issues/132) callouts need Liquid includes — 25 uses across 4 pages; MkDocs `!!! tip` syntax is unsupported
-- [#150](https://github.com/elixir-europe/ds-handbook/issues/150) 89 contractions, and they sit in the meta pages, not the content
-  - `how-to-contribute` 31, `about` 25, `style-guide` 17 — near-absent from guidance and indicator pages
+- [ ] [#136](https://github.com/elixir-europe/ds-handbook/issues/136) there is still no favicon file anywhere in the repo — the `elixir-toolkit-theme` default is being served
+- [ ] [#137](https://github.com/elixir-europe/ds-handbook/issues/137) the magpie is still mid-flight; nothing new merged on `assets/img/magpie-dark.svg`
+- [ ] [#132](https://github.com/elixir-europe/ds-handbook/issues/132) callouts still need Liquid includes — 25 uses across 4 pages, unchanged; MkDocs `!!! tip` syntax is unsupported
+- [ ] [#150](https://github.com/elixir-europe/ds-handbook/issues/150) contractions sit in the meta pages, not the content
   - `style-guide.md:16` prescribes exactly this voice, so this is a documented decision being contested
   - if the decision changes, the style guide changes first, then the pages follow
-- [#27](https://github.com/elixir-europe/ds-handbook/issues/27) **closed on 2026-09-09.** It was blocked on the wireframes, which shipped: `_custom_classes.scss` is 3360 lines
+- [x] [#27](https://github.com/elixir-europe/ds-handbook/issues/27) closed on 2026-09-09. It was blocked on the wireframes, which shipped: `_custom_classes.scss` is 3360 lines
+- [ ] **New** [#157](https://github.com/elixir-europe/ds-handbook/issues/157) pull quote does not render correctly for longer sentences (@sitjart)
+- [ ] **New** [#158](https://github.com/elixir-europe/ds-handbook/issues/158) update and test accessibility of the handbook (@MijkeJetten)
 
-**Deliverable:** a decision on [#150](https://github.com/elixir-europe/ds-handbook/issues/150) and [#132](https://github.com/elixir-europe/ds-handbook/issues/132) written into the style guide. Design work can follow later.
+**Deliverable:** a decision on [#150](https://github.com/elixir-europe/ds-handbook/issues/150) and [#132](https://github.com/elixir-europe/ds-handbook/issues/132) written into the style guide. **Not taken.** Both are still one conversation, not one commit.
 
 ---
 
 ## Track F: quick wins
 
-*Under 15 minutes each, good for warming up or for newcomers.*
+*Under 15 minutes each. 1 of 7 merged, 2 more sitting in open PRs.*
 
-- **[#142](https://github.com/elixir-europe/ds-handbook/issues/142) swap one dead URL**
-  The DGT PDF 403s; `https://ec.europa.eu/info/sites/default/files/styleguide_english_dgt_en.pdf` returns 200. The EC wiki link now works — fixed upstream.
-- **[#113](https://github.com/elixir-europe/ds-handbook/issues/113) change one word**
-  `mm-support-network` L3: "Established" → "Minimal network participation", or change the model instead — but pick one.
-- **Fill in one description**
+- [ ] **[#142](https://github.com/elixir-europe/ds-handbook/issues/142) swap one dead URL**
+  `pages/about/style-guide.md:12` still links `commission.europa.eu/system/files/2023-01/styleguide_english_dgt_en.pdf`, which 403s. `https://ec.europa.eu/info/sites/default/files/styleguide_english_dgt_en.pdf` returns 200.
+- [ ] **[#113](https://github.com/elixir-europe/ds-handbook/issues/113) change one word**
+  `mm-support-network` L3 still reads "Established network participation"; the model still says "Minimal network participation". Change one or the other — but pick one.
+- [ ] **Fill in one description**
   `pages/guidance/g-support-rdm-training.md` still has `description: How to ` in its frontmatter.
-- **Add two sidebar entries**
-  `g-support-rdm-training` and `g-legal-elsi` are missing from `_data/sidebars/guidance.yml`. => PR [#155](https://github.com/elixir-europe/ds-handbook/pull/155)
-- **[#143](https://github.com/elixir-europe/ds-handbook/issues/143) fix CODEOWNERS**
-  Drop `@martin-nc`, and add owners for the content directories — today only `/assets` and `/_sass` have any.
-- **[#140](https://github.com/elixir-europe/ds-handbook/issues/140) add the PR template**
-  A complete draft is already sitting in the issue body; it just needs a file at `.github/PULL_REQUEST_TEMPLATE.md`.
-- **Delete one stray file**
-  `pages/case-studies/uvie_interdisciplinaryDS` is a tracked 1-byte file with no extension that Jekyll copies into `_site/`.
+- [ ] **Add two sidebar entries** — written, unmerged
+  `g-support-rdm-training` and `g-legal-elsi` are still missing from `_data/sidebars/guidance.yml`. PR [#155](https://github.com/elixir-europe/ds-handbook/pull/155) (@dhuzard) does it; PR [#156](https://github.com/elixir-europe/ds-handbook/pull/156) was the same fix and has been closed as a duplicate.
+- [ ] **[#143](https://github.com/elixir-europe/ds-handbook/issues/143) fix CODEOWNERS**
+  `CODEOWNERS` is unchanged — `@martin-nc` still there, still only `/assets` and `/_sass` have owners.
+- [x] **[#140](https://github.com/elixir-europe/ds-handbook/issues/140) add the PR template** — merged as PR [#152](https://github.com/elixir-europe/ds-handbook/pull/152)
+  - [ ] but it landed at `.github/ISSUE_TEMPLATE/PULL_REQUEST_TEMPLATE.md`. GitHub only reads pull request templates from the repository root, `docs/`, or `.github/` — not from `.github/ISSUE_TEMPLATE/`. Move the file to `.github/PULL_REQUEST_TEMPLATE.md`, open a throwaway PR to confirm it pre-fills, then close [#140](https://github.com/elixir-europe/ds-handbook/issues/140)
+- [ ] **Delete one stray file** — written, unmerged
+  `pages/case-studies/uvie_interdisciplinaryDS` is still on `main`: a tracked 1-byte file with no extension that Jekyll copies into `_site/`. PR [#154](https://github.com/elixir-europe/ds-handbook/pull/154) (@dhuzard) removes it.
 
 ---
 
 ## Close straight away
 
-*Validated against the code — no work left, or the wrong repo.*
+*Validated against the code — no work left, or the wrong repo. Re-checked 2026-09-10.*
 
-- **`ds-handbook` [#26](https://github.com/elixir-europe/ds-handbook/issues/26) · create markdown pages for all indicators — DONE**
-  All 25 model indicators have a page. Every `page_id` matches an `indicatorId` in both directions, no orphans either way.
-- **`ds-handbook` [#36](https://github.com/elixir-europe/ds-handbook/issues/36) · DSW output template — DUPLICATE of MM [#6](https://github.com/elixir-europe/rdm-maturity-model/issues/6)**
-  MM [#6](https://github.com/elixir-europe/rdm-maturity-model/issues/6) is further along: KM live at `datarex:RDM-MM:0.1.2`, PR [#14](https://github.com/elixir-europe/rdm-maturity-model/pull/14) open. Caveat: a DSW document template is not a knowledge model — confirm with Mijke first.
-- **`rdm-maturity-model` [#8](https://github.com/elixir-europe/rdm-maturity-model/issues/8) · assessment guidance — WRONG REPO**
-  Its own comment records the contentathon decision to move this content to the handbook. Close or transfer; it overlaps PR [#151](https://github.com/elixir-europe/ds-handbook/pull/151).
-- **`ds-handbook` [#27](https://github.com/elixir-europe/ds-handbook/issues/27) · implement changes on scss — ALREADY CLOSED**
-  Closed by @sitjart on 2026-09-09, while this page was being written. Nothing to do; listed here so it does not get re-triaged.
-- **Housekeeping · labels**
-  7 `ds-handbook` issues and all 6 maturity-model issues carry no labels at all — five minutes with the label picker.
+- [ ] **`ds-handbook` [#26](https://github.com/elixir-europe/ds-handbook/issues/26) · create markdown pages for all indicators — DONE, still open**
+  All 25 model indicators have a page. Every `page_id` matches an `indicatorId` in both directions, no orphans either way. Nobody closed it yesterday.
+- [ ] **`ds-handbook` [#36](https://github.com/elixir-europe/ds-handbook/issues/36) · DSW output template — DUPLICATE of MM [#6](https://github.com/elixir-europe/rdm-maturity-model/issues/6)**
+  MM [#6](https://github.com/elixir-europe/rdm-maturity-model/issues/6) is further along: KM live at `datarex:RDM-MM:0.1.2`, PR [#14](https://github.com/elixir-europe/rdm-maturity-model/pull/14) open. Caveat: a DSW document template is not a knowledge model — confirm with Mijke first. Still open.
+- [ ] **`rdm-maturity-model` [#8](https://github.com/elixir-europe/rdm-maturity-model/issues/8) · assessment guidance — WRONG REPO**
+  Its own comment records the contentathon decision to move this content to the handbook. Close or transfer; it overlaps PR [#151](https://github.com/elixir-europe/ds-handbook/pull/151). Still open.
+- [x] **`ds-handbook` [#27](https://github.com/elixir-europe/ds-handbook/issues/27) · implement changes on scss — CLOSED**
+  Closed by @sitjart on 2026-09-09.
+- [ ] **Housekeeping · labels**
+  Still 7 unlabelled `ds-handbook` issues ([#36](https://github.com/elixir-europe/ds-handbook/issues/36), [#38](https://github.com/elixir-europe/ds-handbook/issues/38), [#49](https://github.com/elixir-europe/ds-handbook/issues/49), [#83](https://github.com/elixir-europe/ds-handbook/issues/83), [#113](https://github.com/elixir-europe/ds-handbook/issues/113), [#142](https://github.com/elixir-europe/ds-handbook/issues/142), [#158](https://github.com/elixir-europe/ds-handbook/issues/158)) and all 5 open maturity-model issues — five minutes with the label picker.
 
 ---
 
 ## Open PRs: 20 minutes of review
 
-*The cheapest progress available today.* [#149](https://github.com/elixir-europe/ds-handbook/pull/149) (National Data Support Network in Finland) was merged on 2026-09-09 and has come off this list.
+*The cheapest progress available today — and it got cheaper: yesterday's session closed 4 of the 6 PRs on the old list and opened 6 new ones.*
 
-| PR | State | Note |
-|---|---|---|
-| `ds-handbook` [#151](https://github.com/elixir-europe/ds-handbook/pull/151) · extending maturity model index page by guidance | Ready | Overlaps MM [#8](https://github.com/elixir-europe/rdm-maturity-model/issues/8) and [#35](https://github.com/elixir-europe/ds-handbook/issues/35) — review it and those two get simpler |
-| `ds-handbook` [#147](https://github.com/elixir-europe/ds-handbook/pull/147) · Update CONTRIBUTORS.yaml | Ready | Trivial |
-| `ds-handbook` [#148](https://github.com/elixir-europe/ds-handbook/pull/148) · Update style-guide.md | Draft | Fixes an internal anchor. Note it touches the same file as [#142](https://github.com/elixir-europe/ds-handbook/issues/142) but does not fix the dead links — combine them |
-| `ds-handbook` [#141](https://github.com/elixir-europe/ds-handbook/pull/141) · Add CITATION.cff | Draft | Blocks the whole of Track C. Finish it first |
-| `rdm-maturity-model` [#15](https://github.com/elixir-europe/rdm-maturity-model/pull/15) and [#14](https://github.com/elixir-europe/rdm-maturity-model/pull/14) · authoring guidelines, DSW KM | Ready | These *are* MM [#3](https://github.com/elixir-europe/rdm-maturity-model/issues/3) and MM [#6](https://github.com/elixir-europe/rdm-maturity-model/issues/6). Both need a reviewer, not an author |
+**Merged since this page was written:** [#141](https://github.com/elixir-europe/ds-handbook/pull/141), [#147](https://github.com/elixir-europe/ds-handbook/pull/147), [#149](https://github.com/elixir-europe/ds-handbook/pull/149), [#152](https://github.com/elixir-europe/ds-handbook/pull/152), [#153](https://github.com/elixir-europe/ds-handbook/pull/153) · MM [#16](https://github.com/elixir-europe/rdm-maturity-model/pull/16), [#17](https://github.com/elixir-europe/rdm-maturity-model/pull/17), [#18](https://github.com/elixir-europe/rdm-maturity-model/pull/18), [#19](https://github.com/elixir-europe/rdm-maturity-model/pull/19), [#21](https://github.com/elixir-europe/rdm-maturity-model/pull/21). **Closed unmerged:** [#156](https://github.com/elixir-europe/ds-handbook/pull/156) (duplicate of [#155](https://github.com/elixir-europe/ds-handbook/pull/155)).
+
+| PR | State | Merged? | Note |
+|---|---|---|---|
+| `ds-handbook` [#154](https://github.com/elixir-europe/ds-handbook/pull/154) · Remove stray case study file | Ready | [ ] | One deletion. Closes a Track F item outright |
+| `ds-handbook` [#155](https://github.com/elixir-europe/ds-handbook/pull/155) · Add missing guidance sidebar entries | Ready | [ ] | Two lines of YAML. Closes another Track F item and half of [#22](https://github.com/elixir-europe/ds-handbook/issues/22)'s leftovers |
+| `ds-handbook` [#160](https://github.com/elixir-europe/ds-handbook/pull/160) · Link checker GitHub action | Ready | [ ] | This *is* [#146](https://github.com/elixir-europe/ds-handbook/issues/146) and a third of Track B's deliverable |
+| `ds-handbook` [#159](https://github.com/elixir-europe/ds-handbook/pull/159) · Update Data-Support-Network-Finland.md | Ready | [ ] | Follow-up to the merged [#153](https://github.com/elixir-europe/ds-handbook/pull/153) |
+| `ds-handbook` [#161](https://github.com/elixir-europe/ds-handbook/pull/161) · Added campfire about NDSN | Ready | [ ] | Opened this morning |
+| `ds-handbook` [#151](https://github.com/elixir-europe/ds-handbook/pull/151) · extending maturity model index page by guidance | Ready | [ ] | Overlaps MM [#8](https://github.com/elixir-europe/rdm-maturity-model/issues/8) and [#35](https://github.com/elixir-europe/ds-handbook/issues/35) — review it and those two get simpler |
+| `ds-handbook` [#148](https://github.com/elixir-europe/ds-handbook/pull/148) · Update style-guide.md | Draft | [ ] | Fixes an internal anchor. Touches the same file as [#142](https://github.com/elixir-europe/ds-handbook/issues/142) but does not fix the dead link — combine them |
+| `rdm-maturity-model` [#20](https://github.com/elixir-europe/rdm-maturity-model/pull/20) · Drop the generated YAML copy of the model | Ready | [ ] | The actual fix behind the already-closed MM [#11](https://github.com/elixir-europe/rdm-maturity-model/issues/11). Merging it settles Track A's data-key clash |
+| `rdm-maturity-model` [#15](https://github.com/elixir-europe/rdm-maturity-model/pull/15) and [#14](https://github.com/elixir-europe/rdm-maturity-model/pull/14) · authoring guidelines, DSW KM | Ready | [ ] | These *are* MM [#3](https://github.com/elixir-europe/rdm-maturity-model/issues/3) and MM [#6](https://github.com/elixir-europe/rdm-maturity-model/issues/6). Both need a reviewer, not an author. Unchanged since yesterday |
