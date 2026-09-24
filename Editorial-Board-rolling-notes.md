@@ -20,10 +20,12 @@ Important to specify, as EB can mean different things; Consider scope: handbook 
 We discuss suggested tasks [under formalising step #3](History-and-steps-for-formalising-the-DS-Handbook-Editorial-Board): 
 - _Coordination_: we agree that it is core to the EB
 - _Content review_: decide if content fits the handbook/scope; coordinate content ourselves for now, later maybe broader content review team and expert team to rely on as this is part of a professional handbook (incl. crediting); decide on versioning; gap and overlap identification, which also implies that we decide on prioritisation; create a past-MVP roadmap with next steps 
-- _Structure/style/language_: handle by LLMs? With final human review as well of course; warning: even with good prompt and style guide it is very cumbersome to have AI do it
-Items under [formalising step #2](History-and-steps-for-formalising-the-DS-Handbook-Editorial-Board) go hand in hand with items under step #3, so we should take that up as well (the "Bert" of RDMkit); integration/crosslinks with Bio.tools, FAIRsharing, annotation etc; integration is technical but also more decision making (and tech should support)
+- _Structure/style/language_: handle by LLMs? With final human review as well of course; warning: even with good prompt and style guide it is very cumbersome to have AI do it. 
 - _Training_: better use onboarding, documentation for maintainer/board members
-- _Outreach and dissemination_: part of EB, e.g., community work, weekly briefs, activities in context of broader ecosystem, incl. impact, also outside LS; make sure we have a media kit and animation
+- _Outreach and dissemination_: part of EB, e.g., community work, weekly briefs, activities in context of broader ecosystem, incl. impact, also outside LS; make sure we have a media kit and animation  
+
+Items under [formalising step #2](History-and-steps-for-formalising-the-DS-Handbook-Editorial-Board) go hand in hand with items under step #3, so we should take that up as well (the "Bert" of RDMkit); integration/crosslinks with Bio.tools, FAIRsharing, annotation etc; integration is technical but also more decision making (and tech should support)
+
 
 ### Q3. Who? Do we want to be in the EB after discussion?
 _Vilem_: yes, involvement in next steps MM and DSH as trustworthy source, incl. outreach to LU DSs
