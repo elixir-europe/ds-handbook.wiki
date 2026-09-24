@@ -1,10 +1,10 @@
 # Content documentation
-- [Branding](Branding)
 - [Templates](Templates)
 
 # Design documentation
 - [User Journeys](User-Journeys)
 - [Wire framing concepts](Wire-framing-concepts)
+- [Branding](Branding)
 
 # Event pages
 - [2025 BioHackathon Project](2025-BioHackathon-Project)
