@@ -1,27 +1,27 @@
 # Case study template
 ---
-layout: case-study
-title: "CASE STUDY TITLE"
-description: "A 20–40 word summary describing the core outcome or insight."
-contributors: 
-theme: e.g. lack of training, unclear roles, fragmented coordination, policy gap)
-scale: ["Individual / Team / Institutional / National / International"]
-Domain/Discipline of origin not who is interested in your case study: life sciences, [expand: other fields], domain-agnostic, cross-domain (pre-established in a yaml file)
-related_pages:
+layout: case-study.  
+title: "CASE STUDY TITLE".  
+description: "A 20–40 word summary describing the core outcome or insight."  
+contributors:   
+theme: e.g. lack of training, unclear roles, fragmented coordination, policy gap)  
+scale: ["Individual / Team / Institutional / National / International"]. 
+Domain/Discipline of origin not who is interested in your case study: life sciences, [expand: other fields], domain-agnostic, cross-domain (pre-established in a yaml file)  
+related_pages:  
 
 ---
 
 
-Front matter:
-- categories of problem solved/addressed (pre-established in a yaml file, e.g. lack of training, unclear roles, fragmented coordination, policy gap)
-- Location: organisation(s), countries(s)
-- Scale: Individual, team, institutional, national/regional, international
-- Domain/Discipline of origin not who is interested in your case study: life sciences, [expand: other fields], domain-agnostic, cross-domain (pre-established in a yaml file)
-- Summary (inside the top highlights box) 140–160 characters
-- Contributors 
-- Relationships
-What is the theory? [connect to guidance pages related to case study]
-How will this help to progress in the maturity model? [connect to maturity model indicators relevant to the case]
+`Front matter:`  
+`- categories of problem solved/addressed (pre-established in a yaml file, e.g. lack of training, unclear roles, fragmented coordination, policy gap)`   
+`- Location: organisation(s), countries(s)`.  
+`- Scale: Individual, team, institutional, national/regional, international`.  
+`- Domain/Discipline of origin not who is interested in your case study: life sciences, [expand: other fields], domain-agnostic, cross-domain (pre-established in a yaml file)`.  
+`- Summary (inside the top highlights box) 140–160 characters`.  
+`- Contributors `   
+`- Relationships`.  
+`What is the theory? [connect to guidance pages related to case study]`.  
+`How will this help to progress in the maturity model? [connect to maturity model indicators relevant to the case]`. 
 
 _______________________
 ## Context & need (mandatory)
