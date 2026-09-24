@@ -3,7 +3,7 @@ Mijke, Hana, Niclas, Heleri, Jeanne, Vilem
 
 - _How to meet?_ regular working meeting (practical; more practical) + general meetings (more strategical; most important, voting, people should be there if possible)
 - _To keep track?_ Via Github, with tags, in one place, transparant; some people might need an intro; creating good tasks and priorities (as that is the main prio of this group; what tools do we have for that in Github)
-- _Create workflow SOP_: PR requests, open issues, approval of issues, who reviews etc; speed and priorities
+- _Create workflow SOP_: PR requests, open issues, approval of issues, who reviews etc; speed and priorities. [Issue #175](https://github.com/elixir-europe/ds-handbook/issues/175)
 - _Use wiki pages_: track meetings, agreements, 
 
 - We checked the issue list - started with tags, what they mean and colors and working with it
