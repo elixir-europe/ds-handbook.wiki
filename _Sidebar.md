@@ -12,3 +12,4 @@
 
 # Editorial Board
 - [Rolling notes](Editorial-Board-rolling-notes)
+- [History & formalising the EB](History-and-steps-for-formalising-the-DS-Handbook-Editorial-Board)
