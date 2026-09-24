@@ -17,7 +17,7 @@ Summary of answers: professionally and ambitions wise, we do, but ideally lightw
 
 ### Q2. What should the EB do?
 Important to specify, as EB can mean different things; Consider scope: handbook version 1, also new developments, or just keeping up-to-date, even rethinking towards the future? And: should it include linking manament, database management, style, tools integration; We could devide roles among us
-We discuss suggested tasks under 3 above: 
+We discuss suggested tasks [under formalising step 3](History-and-steps-for-formalising-the-DS-Handbook-Editorial-Board): 
 - Coordination: we agree that it is core to the EB
 - Content review: decide if content fits the handbook/scope; coordinate content ourselves for now, later maybe broader content review team and expert team to rely on as this is part of a professional handbook (incl. crediting); decide on versioning; gap and overlap identification, which also implies that we decide on prioritisation; create a past-MVP roadmap with next steps 
 - Structure/style/language: handle by LLMs? With final human review as well of course; warning: even with good prompt and style guide it is very cumbersome to have AI do it
