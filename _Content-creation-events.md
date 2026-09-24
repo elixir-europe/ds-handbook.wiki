@@ -1,0 +1,1 @@
+To collate event information
