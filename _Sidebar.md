@@ -9,6 +9,8 @@
 # Event pages
 - [2025 BioHackathon Project](2025-BioHackathon-Project)
 - [Contentathon II 2026‐09](Contentathon-II-2026%E2%80%9009)
+- [2026 BioHackathon Project](2026-BioHackathon-Project)
+
 
 # Editorial Board
 - [Rolling notes](Editorial-Board-rolling-notes)
