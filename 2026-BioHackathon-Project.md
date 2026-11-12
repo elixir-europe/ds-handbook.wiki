@@ -19,7 +19,7 @@ Repos: [`rdm-maturity-model`](https://github.com/elixir-europe/rdm-maturity-mode
 5. Questions go to [channel TBD]. Daily sync at [time TBD]; online participants are welcome.
 6. To see your change rendered, use the fork preview (TOOL-2) or the Codespace (TOOL-10). For text-only changes the GitHub web editor is enough.
 
-**Legend.** Priority: **Must** (the part's goal needs it) · **Should** (wanted, can slip) · **Could** (stretch). Size: **S** up to 2 h · **M** half a day to a day · **L** more than a day. 🟢 = no dependencies.
+**Legend.** Priority: **Must** (the part's goal needs it) · **Should** (wanted, can slip) · **Could** (stretch). Size: **S** up to 2 h · **M** half a day to a day · **L** more than a day. 🟢 = no dependencies. ✅ = done (checked against GitHub on Thu 12 Nov).
 
 ## Already settled
 
@@ -44,7 +44,7 @@ The content workflow itself is decided Monday morning too, as task CW-1.
 
 | Day | A. Maturity Model 2.0 | B. Handbook content workflow |
 |---|---|---|
-| Mon | Content check of [#23] first thing · merge [#20], [#15] · REL-1 procedure draft, REL-2 tags · start DSW-1, PDF-0, WEB-1 on the [#23] branch | Workflow v1 signed off by lunch (CW-1) · PR and issue templates, fork preview, labels · reviewer rota · the four waiting content PRs go through v1 |
+| Mon | Content check of [#23] first thing ✅ · merge [#20], [#15] ✅ · REL-1 procedure draft, REL-2 tags · start DSW-1, PDF-0, WEB-1 on the [#23] branch | Workflow v1 signed off by lunch (CW-1) · PR and issue templates, fork preview ✅, labels · reviewer rota · the four waiting content PRs go through v1 |
 | Tue | Content check done + DSW-1 verdict → freeze the 2.0 shape · REL-3: release 1.2.2 · DSW-2 · PDF-A1 | Onboarding session for the content group, first thing · content PRs start arriving · triage twice a day · PR-Agent comments on content PRs, if the board agrees |
 | Wed | Merge [#23] + [#172] together → handbook on 2.0 · DSW-3 import test · PDFs on 2.0 | Triage · frontmatter validator in advisory mode · CODEOWNERS · fix what Tuesday showed |
 | Thu | DSW-4 report template · PDF-B · WEB-3 downloads block · REL-6 release notes | Triage · retro with the content group and the board (CW-5) |
@@ -60,8 +60,8 @@ Everything the 2.0.0 release needs: the model PRs, the release procedure, DSW, t
 
 ```mermaid
 flowchart LR
-  CC["M-0: content check of #23"] --> M3
-  M1["MM #20: drop YAML"] --> M2["MM #15: authoring guide"] --> M3["MM #23: model 2.0.0"]
+  CC["M-0: content check of #23 ✅"] --> M3
+  M1["MM #20: drop YAML ✅"] --> M2["MM #15: authoring guide ✅"] --> M3["MM #23: model 2.0.0 ✅"]
   T["REL-2/REL-3: tag v1.2.1, release v1.2.2"] --> M3
   DSW1["DSW-1: KM mapping"] --> M3
   M3 --> WEB["#172: handbook on 2.0, submodule synced"]
@@ -82,10 +82,10 @@ The PRs the rest of Part A builds on. People with merge rights on the MM repo ta
 
 | ID | Task | Pri | Size | Depends on |
 |---|---|---|---|---|
-| M-0 🟢 | **Content check of [#23]** by a content-team person. Don't read the JSON diff: `scripts/verify_migration.py` already proves no handbook text was lost. What needs human eyes are the 17 hand-made decisions in the three tables at the top of `scripts/migrate_from_handbook.py` (`INDICATOR_NAMES` 12, `TITLE_DECISIONS` 1, `TYPO_FIXES` 4), plus a read-through of a few generated pages | Must | S | — |
-| M-1 | Review and merge MM [#20] (drop the generated YAML and its workflow) | Must | S | — |
-| M-2 | Rebase MM [#15] after M-1 (its diff shrinks to `CONTRIBUTING.md` + `.gitignore`), review the authoring guide, merge | Must | S | M-1 |
-| M-3 | MM [#23]: rebase (drop the YAML diff), tick its TODOs, bump `timestamp` (still 2025-12-15), merge as 2.0.0 together with [#172]. Check whether it settles handbook [#113] (level naming) | Must | M | M-0, M-2, D-2, DSW-1, REL-3 |
+| ✅ M-0 🟢 | **Content check of [#23]** by a content-team person. Don't read the JSON diff: `scripts/verify_migration.py` already proves no handbook text was lost. What needs human eyes are the 17 hand-made decisions in the three tables at the top of `scripts/migrate_from_handbook.py` (`INDICATOR_NAMES` 12, `TITLE_DECISIONS` 1, `TYPO_FIXES` 4), plus a read-through of a few generated pages | Must | S | — |
+| ✅ M-1 | Review and merge MM [#20] (drop the generated YAML and its workflow) | Must | S | — |
+| ✅ M-2 | Rebase MM [#15] after M-1 (its diff shrinks to `CONTRIBUTING.md` + `.gitignore`), review the authoring guide, merge | Must | S | M-1 |
+| ✅ M-3 | MM [#23]: rebase (drop the YAML diff), tick its TODOs, bump `timestamp` (still 2025-12-15), merge as 2.0.0 together with [#172]. Check whether it settles handbook [#113] (level naming) | Must | M | M-0, M-2, D-2, DSW-1, REL-3 |
 | M-4 | Close MM [#14] | Must | S | — |
 
 ### A2: Releases
@@ -193,7 +193,7 @@ Proposals to react to, so Monday morning is a sign-off rather than a blank page.
 | ID | Task | Pri | Size | Skills | Depends on |
 |---|---|---|---|---|---|
 | TOOL-1 🟢 | PR and issue templates fit for the week. Move the PR template to `.github/PULL_REQUEST_TEMPLATE.md` (in `.github/ISSUE_TEMPLATE/`, GitHub never uses it) and align its checklist with the guide: the frontmatter lists differ (the guide adds `type`), and it only describes the signpost structure, not case studies. `new-page-request.md` still talks about "the RDMkit website" and sets a `new page request` label that doesn't exist. Add CW-1's "ready for review" criteria once decided | Must | S | GitHub | — |
-| TOOL-2 🟢 | Fix fork previews. The guide's option A (Pages → *Deploy from a branch*) uses GitHub's built-in Jekyll, which doesn't run the site's own plugin (`_plugins/inline_svg.rb`, used by `related-pages.html` and the navigation tiles), so a fork preview most likely fails to build. Test on a fork. If so, rewrite option A around *Source: GitHub Actions*; note that `jekyll.yml` deploys only from the default branch or a manual run. [#172] adds a second plugin, so this matters more after Wednesday | Must | S | GitHub Pages, Jekyll | — |
+| ✅ TOOL-2 🟢 | Fix fork previews. The guide's option A (Pages → *Deploy from a branch*) uses GitHub's built-in Jekyll, which doesn't run the site's own plugin (`_plugins/inline_svg.rb`, used by `related-pages.html` and the navigation tiles), so a fork preview most likely fails to build. Test on a fork. If so, rewrite option A around *Source: GitHub Actions*; note that `jekyll.yml` deploys only from the default branch or a manual run. [#172] adds a second plugin, so this matters more after Wednesday | Must | S | GitHub Pages, Jekyll | — |
 | TOOL-3 | Labels and a board view: create the review-status labels CW-1 decides on, a project view of content PRs by status for the triage person | Must | S | GitHub | CW-1 |
 | TOOL-4 🟢 | Page templates ([#25]): check `pages/_TEMPLATE_page.md` and `pages/case-studies/_TEMPLATE_case_study.md` against the style guide before the content group uses them, with an editor. Later: align them with the validator (TOOL-7); drop the indicator template once [#172] is merged (those pages are generated) | Should | M | Markdown, editors | — |
 | TOOL-5 🟢 | **PR-Agent**: trial the [PR-Agent] GitHub Action on a fork on Monday, tuned with `extra_instructions` to the style guide, templates and frontmatter. If the board agrees, turn it on for the week's content PRs as advisory comments, never approval. Compare with Copilot review, which already ran on [#160]. Friday: keep, tune or drop | Should | M | GitHub Actions | API key |
@@ -230,12 +230,12 @@ Small, self-contained site work for whoever has time. It may not be picked up at
 
 ## Out of scope for this working group
 
-Writing content belongs to the content group and editors: [#83], [#40], [#33], [#34], [#35], [#38], [#150], the text of [#171], MM [#7], MM [#24]. Technical people can help, but don't pick these up as technical tasks. Content PRs go through the Part B workflow.
+Writing content belongs to the content group and editors: [#83], [#40], [#33] ✅, [#34] ✅, [#35], [#38] ✅, [#150] ✅, the text of [#171], MM [#7], MM [#24]. Technical people can help, but don't pick these up as technical tasks. Content PRs go through the Part B workflow.
 
 ## Before Monday (organisers)
 
 For Part A:
-- [ ] Name the content reviewer for [#23] (M-0); if they can start before Monday, even better
+- [x] Name the content reviewer for [#23] (M-0); if they can start before Monday, even better
 - [ ] Discuss D-1 to D-3 in advance; D-2 needs the editorial board
 - [ ] A DSW test instance with an admin account (to import KM and templates), and access to the `datarex` organisation in the DSW registry
 - [ ] Edit rights on Zenodo record [18172336] for whoever runs REL-3
