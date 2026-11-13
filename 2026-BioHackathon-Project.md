@@ -10,6 +10,15 @@ The week has three parts. They share people and a daily rhythm, but not their de
 
 Repos: [`rdm-maturity-model`](https://github.com/elixir-europe/rdm-maturity-model) (the model, `_data/maturity_model.json`) · [`ds-handbook`](https://github.com/elixir-europe/ds-handbook) (Jekyll site; pulls the model in as a submodule at `_external/rdm-maturity-model`, read through the `_data/shared` symlink)
 
+## Where the week ended
+
+The event is over. The ✅ and 🔄 marks below show the state on GitHub on Friday 13 November. During the week, 39 handbook PRs from 12 people and 3 model PRs were merged.
+
+- **A. Maturity Model 2.0.** Model 2.0.0 is merged (MM [#23]), and the handbook renders it from the model ([#172]): the submodule is pinned, and all 25 old indicator URLs still work. The DSW mapping is settled on MM [#26] with no change to the model, and the knowledge model generator was tested in DSW 5.0.0 (MM [#29], draft). Still to do before the release (MM [#25](https://github.com/elixir-europe/rdm-maturity-model/issues/25)): review and merge the release procedure and workflow (MM [#28]), tags, release notes, the dry run, and both PDFs, which nobody started.
+- **B. Content workflow.** The four waiting content PRs and everything the content group sent during the week are merged; no handbook PR is open. Fork previews ([#200]), the link checker ([#160]), CODEOWNERS, the style-guide links and the tool-list cleanup are merged. Not done: the written workflow ([#175]), the review-status labels, the PR template move (TOOL-1) and the devcontainer (TOOL-10).
+- **C. Look and feel.** Not picked up. [#203] collects ideas on headings and accessibility.
+- **Follow-up issues opened during the week:** [#214] Dependabot for the workflow actions, [#224] domain pages list their indicators by hand, [#225] contributor credits after the migration, MM [#27] criteria label formatting.
+
 ## How to join in
 
 1. Pick a part. **A** if you want to work on the model, DSW or the PDFs. **B** if you are on the editorial board, from RDMkit, or like GitHub tooling. **C** if you are a designer with time left over.
@@ -19,7 +28,7 @@ Repos: [`rdm-maturity-model`](https://github.com/elixir-europe/rdm-maturity-mode
 5. Questions go to [channel TBD]. Daily sync at [time TBD]; online participants are welcome.
 6. To see your change rendered, use the fork preview (TOOL-2) or the Codespace (TOOL-10). For text-only changes the GitHub web editor is enough.
 
-**Legend.** Priority: **Must** (the part's goal needs it) · **Should** (wanted, can slip) · **Could** (stretch). Size: **S** up to 2 h · **M** half a day to a day · **L** more than a day. 🟢 = no dependencies. ✅ = done (checked against GitHub on Thu 12 Nov).
+**Legend.** Priority: **Must** (the part's goal needs it) · **Should** (wanted, can slip) · **Could** (stretch). Size: **S** up to 2 h · **M** half a day to a day · **L** more than a day. 🟢 = no dependencies. ✅ = done · 🔄 = started, not finished (an open PR, or partly done). Checked against GitHub after the event, Fri 13 Nov.
 
 ## Already settled
 
@@ -34,9 +43,9 @@ Repos: [`rdm-maturity-model`](https://github.com/elixir-europe/rdm-maturity-mode
 
 | # | Decision | Recommendation | Blocks |
 |---|---|---|---|
-| D-1 | Indicator pages: Jekyll plugin ([#172], already built) or `.md` files generated and committed? | Plugin, as MM [#22] recommends | WEB-1 |
-| D-2 | MM contributors: reuse the handbook's `CONTRIBUTORS.yaml`, or the MM keeps its own list (what [#23] does now)? | Needs the editorial board | M-3, WEB-4 |
-| D-3 | Zenodo route (REL-4) | Continue the existing record | REL-3 |
+| ✅ D-1 | Indicator pages: Jekyll plugin ([#172], already built) or `.md` files generated and committed? | Plugin, as MM [#22] recommends → **plugin**, merged with [#172] | WEB-1 |
+| ✅ D-2 | MM contributors: reuse the handbook's `CONTRIBUTORS.yaml`, or the MM keeps its own list (what [#23] does now)? | Needs the editorial board → **the MM keeps its own list**, shown on `/maturity-model`; how `/contributors` credits them is [#225] | M-3, WEB-4 |
+| 🔄 D-3 | Zenodo route (REL-4) | Continue the existing record → proposed in MM [#28] | REL-3 |
 
 The content workflow itself is decided Monday morning too, as task CW-1.
 
@@ -44,9 +53,9 @@ The content workflow itself is decided Monday morning too, as task CW-1.
 
 | Day | A. Maturity Model 2.0 | B. Handbook content workflow |
 |---|---|---|
-| Mon | Content check of [#23] first thing ✅ · merge [#20], [#15] ✅ · REL-1 procedure draft, REL-2 tags · start DSW-1, PDF-0, WEB-1 on the [#23] branch | Workflow v1 signed off by lunch (CW-1) · PR and issue templates, fork preview ✅, labels · reviewer rota · the four waiting content PRs go through v1 |
-| Tue | Content check done + DSW-1 verdict → freeze the 2.0 shape · REL-3: release 1.2.2 · DSW-2 · PDF-A1 | Onboarding session for the content group, first thing · content PRs start arriving · triage twice a day · PR-Agent comments on content PRs, if the board agrees |
-| Wed | Merge [#23] + [#172] together → handbook on 2.0 · DSW-3 import test · PDFs on 2.0 | Triage · frontmatter validator in advisory mode · CODEOWNERS · fix what Tuesday showed |
+| Mon | Content check of [#23] first thing ✅ · merge [#20], [#15] ✅ · REL-1 procedure draft, REL-2 tags · start DSW-1 ✅, PDF-0, WEB-1 ✅ on the [#23] branch | Workflow v1 signed off by lunch (CW-1) · PR and issue templates, fork preview ✅, labels · reviewer rota · the four waiting content PRs go through v1 ✅ |
+| Tue | Content check done + DSW-1 verdict → freeze the 2.0 shape ✅ · REL-3: release 1.2.2 · DSW-2 · PDF-A1 | Onboarding session for the content group, first thing · content PRs start arriving ✅ · triage twice a day · PR-Agent comments on content PRs, if the board agrees |
+| Wed | Merge [#23] + [#172] together → handbook on 2.0 ✅ · DSW-3 import test ✅ · PDFs on 2.0 | Triage · frontmatter validator in advisory mode · CODEOWNERS ✅ · fix what Tuesday showed |
 | Thu | DSW-4 report template · PDF-B · WEB-3 downloads block · REL-6 release notes | Triage · retro with the content group and the board (CW-5) |
 | Fri | REL-8 dry run · demo | Final workflow in the repo, [#175] closed · PR-Agent recommendation · demo |
 
@@ -63,11 +72,11 @@ flowchart LR
   CC["M-0: content check of #23 ✅"] --> M3
   M1["MM #20: drop YAML ✅"] --> M2["MM #15: authoring guide ✅"] --> M3["MM #23: model 2.0.0 ✅"]
   T["REL-2/REL-3: tag v1.2.1, release v1.2.2"] --> M3
-  DSW1["DSW-1: KM mapping"] --> M3
-  M3 --> WEB["#172: handbook on 2.0, submodule synced"]
-  M3 --> DSW2["DSW-2: KM generator"] --> DSW3["DSW-3: import test"] --> DSW4["DSW-4: report template"]
+  DSW1["DSW-1: KM mapping ✅"] --> M3
+  M3 --> WEB["#172: handbook on 2.0, submodule synced ✅"]
+  M3 --> DSW2["DSW-2: KM generator 🔄"] --> DSW3["DSW-3: import test ✅"] --> DSW4["DSW-4: report template"]
   WEB --> PDF["PDF-A / PDF-B, built in the handbook"]
-  REL1["REL-1: release procedure"] --> T
+  REL1["REL-1: release procedure 🔄"] --> T
   REL1 --> REL["REL-8: 2.0.0 dry run"]
   WEB --> REL
   DSW3 --> REL
@@ -86,7 +95,7 @@ The PRs the rest of Part A builds on. People with merge rights on the MM repo ta
 | ✅ M-1 | Review and merge MM [#20] (drop the generated YAML and its workflow) | Must | S | — |
 | ✅ M-2 | Rebase MM [#15] after M-1 (its diff shrinks to `CONTRIBUTING.md` + `.gitignore`), review the authoring guide, merge | Must | S | M-1 |
 | ✅ M-3 | MM [#23]: rebase (drop the YAML diff), tick its TODOs, bump `timestamp` (still 2025-12-15), merge as 2.0.0 together with [#172]. Check whether it settles handbook [#113] (level naming) | Must | M | M-0, M-2, D-2, DSW-1, REL-3 |
-| M-4 | Close MM [#14] | Must | S | — |
+| ✅ M-4 | Close MM [#14] | Must | S | — |
 
 ### A2: Releases
 
@@ -96,13 +105,13 @@ The PRs the rest of Part A builds on. People with merge rights on the MM repo ta
 
 | ID | Task | Pri | Size | Depends on |
 |---|---|---|---|---|
-| REL-1 🟢 | Write the model's release procedure (MM [#3]), starting from the "Releasing a New Version" section of [#14] and rewritten for JSON as source: bump the `version` block → PR → merge → tag `vX.Y.Z` → GitHub release with the JSON and KM → new Zenodo version → DSW registry → handbook PR syncing the submodule (rebuilds the site and PDFs) → check the version matches everywhere. Zenodo files are frozen once published, so if the model's record should include the PDFs, the handbook step comes before the Zenodo step | Must | M | — |
+| 🔄 REL-1 🟢 | Write the model's release procedure (MM [#3]), starting from the "Releasing a New Version" section of [#14] and rewritten for JSON as source: bump the `version` block → PR → merge → tag `vX.Y.Z` → GitHub release with the JSON and KM → new Zenodo version → DSW registry → handbook PR syncing the submodule (rebuilds the site and PDFs) → check the version matches everywhere. Zenodo files are frozen once published, so if the model's record should include the PDFs, the handbook step comes before the Zenodo step | Must | M | — |
 | REL-2 🟢 | Tag the history: `v1.2.1` on [`c03ff4a`] (identical to the Zenodo file). Optionally also `v1.0.0` (`6631fd1`), `v1.1.0` (`0c6e8e1`), `v1.2.0` (`4c2ef08`), the "Add vX" commits | Must | S | — |
 | REL-3 | Rehearse on **1.2.2**: bump current `main` to 1.2.2 and release it with REL-1, before [#23] merges. 1.x users get a correct file (the Zenodo 1.2.1 has broken weight arrays in `mm-legal-gdpr` and `mm-legal-ethics`), and the procedure gets tested on a small release. If publishing slips, tag it anyway and publish from the tag later | Should | M | REL-1, REL-2, REL-4 |
-| REL-4 | Zenodo route: a new version of the existing record (keeps the concept DOI the PDFs print; manual upload or the Zenodo API with a token) or the GitHub–Zenodo integration (automatic, but starts a new concept DOI and needs an `elixir-europe` org owner). Recommendation: continue the existing record | Must | S | — |
+| 🔄 REL-4 | Zenodo route: a new version of the existing record (keeps the concept DOI the PDFs print; manual upload or the Zenodo API with a token) or the GitHub–Zenodo integration (automatic, but starts a new concept DOI and needs an `elixir-europe` org owner). Recommendation: continue the existing record | Must | S | — |
 | REL-5 | Handbook release strategy ([#145]): what a handbook version means, how often, Zenodo, keeping `CITATION.cff` current | Should | M | — |
 | REL-6 | 2.0.0 release notes: the level shape change and what anyone consuming the JSON has to change | Must | S | M-3 |
-| REL-7 | Release workflow on tag: validate, check the tag equals `versionNumber`, run the KM generator, draft the GitHub release with JSON + KM attached | Could | M | REL-1, DSW-2 |
+| 🔄 REL-7 | Release workflow on tag: validate, check the tag equals `versionNumber`, run the KM generator, draft the GitHub release with JSON + KM attached | Could | M | REL-1, DSW-2 |
 | REL-8 | Friday: dry run of the whole procedure for 2.0.0 up to "publish", on a release-candidate tag | Must | M | REL-1, WEB-2, DSW-3 |
 
 ### A3: Model 2.0 in DSW
@@ -111,9 +120,9 @@ The PRs the rest of Part A builds on. People with merge rights on the MM repo ta
 
 | ID | Task | Pri | Size | Skills | Depends on |
 |---|---|---|---|---|---|
-| DSW-1 🟢 | Map the 2.0 JSON (on the [#23] branch) to KM entities: domain → chapter, indicator → options question, level → answer. Decide where `briefDescription`, `impact` and `criteria` go (advice, annotations?) and how scoring works (answer annotations carrying the weights, or KM metrics). Write it up on MM [#6]; tell M-3 if the schema should change before 2.0 is frozen | Must | M | DSW KM | — |
-| DSW-2 | KM generator in the MM repo (JSON → `.km`). **Keep UUIDs stable:** reuse those of `datarex:RDM-MM:0.1.2` where the entity is unchanged, derive new ones deterministically (e.g. UUIDv5 of `levelId`). A re-run then gives the same KM, and DSW can migrate existing questionnaires. Use the model version as the KM version (2.0.0; the registry is at 0.1.2 today) | Must | L | Python, DSW | DSW-1 |
-| DSW-3 | Import into a test DSW instance, fill a questionnaire, fix what breaks | Must | M | DSW | DSW-2 |
+| ✅ DSW-1 🟢 | Map the 2.0 JSON (on the [#23] branch) to KM entities: domain → chapter, indicator → options question, level → answer. Decide where `briefDescription`, `impact` and `criteria` go (advice, annotations?) and how scoring works (answer annotations carrying the weights, or KM metrics). Write it up on MM [#6]; tell M-3 if the schema should change before 2.0 is frozen | Must | M | DSW KM | — |
+| 🔄 DSW-2 | KM generator in the MM repo (JSON → `.km`). **Keep UUIDs stable:** reuse those of `datarex:RDM-MM:0.1.2` where the entity is unchanged, derive new ones deterministically (e.g. UUIDv5 of `levelId`). A re-run then gives the same KM, and DSW can migrate existing questionnaires. Use the model version as the KM version (2.0.0; the registry is at 0.1.2 today) | Must | L | Python, DSW | DSW-1 |
+| ✅ DSW-3 | Import into a test DSW instance, fill a questionnaire, fix what breaks | Must | M | DSW | DSW-2 |
 | DSW-4 🟢 | Document template (DSW TDK, Jinja2): level reached per indicator, domain scores from the weights, the next level up as "what to work on", a link to the handbook page for each indicator. Layout work can start on KM 0.1.2 | Should | L | Jinja2, HTML/CSS | DSW-2 output when ready |
 | DSW-5 | Style the template in the DS Handbook look: fonts, colours and a logo lockup with ELIXIR taken from the handbook SCSS, which the PDFs use directly | Could | M | design, CSS | DSW-4 |
 | DSW-6 | Registry entry and links: README, MM landing page; restore `dsw_deep_link_prefix` in `_config.yml` so indicator pages can link "assess this in DSW" | Should | S | — | DSW-3 |
@@ -126,12 +135,12 @@ The PRs the rest of Part A builds on. People with merge rights on the MM repo ta
 
 | ID | Task | Pri | Size | Skills | Depends on |
 |---|---|---|---|---|---|
-| WEB-1 🟢 | Review and finish [#172] against the [#23] branch: page content, overview accordion, generated sidebar, `related_pages` and navigation tiles still resolve. [#151] edits the same page (`pages/maturity-model.md`): merge it first or fold it in | Must | M | Ruby, Liquid | D-1 |
-| WEB-2 | Sync the submodule in [#172] to the [#23] merge commit, and drop `--remote` from `jekyll.yml`, so later model changes reach the site only through such PRs (Dependabot can open them). Merge right after [#23] | Must | S | GitHub Actions | M-3 |
+| ✅ WEB-1 🟢 | Review and finish [#172] against the [#23] branch: page content, overview accordion, generated sidebar, `related_pages` and navigation tiles still resolve. [#151] edits the same page (`pages/maturity-model.md`): merge it first or fold it in | Must | M | Ruby, Liquid | D-1 |
+| ✅ WEB-2 | Sync the submodule in [#172] to the [#23] merge commit, and drop `--remote` from `jekyll.yml`, so later model changes reach the site only through such PRs (Dependabot can open them). Merge right after [#23] | Must | S | GitHub Actions | M-3 |
 | WEB-3 | MM landing page: downloads (JSON, PDFs, DSW KM), "run the assessment in DSW", version and DOI | Should | S | Liquid | PDF-C, DSW-6 |
-| WEB-4 | Contributors on MM pages according to D-2 ([#172] adds `mm-contributors.html`) | Should | S | Liquid | D-2 |
+| ✅ WEB-4 | Contributors on MM pages according to D-2 ([#172] adds `mm-contributors.html`) | Should | S | Liquid | D-2 |
 | WEB-5 🟢 | A place in the navigation for the assessment and implementation guidance ([#171]); the content group writes it | Should | S | Jekyll | — |
-| WEB-6 | After merge: old indicator URLs still resolve, no broken `related_pages` (the link checker from TOOL-8 covers the first) | Must | S | — | WEB-2, TOOL-8 |
+| ✅ WEB-6 | After merge: old indicator URLs still resolve, no broken `related_pages` (the link checker from TOOL-8 covers the first) | Must | S | — | WEB-2, TOOL-8 |
 
 ### A5: PDF of the model
 
@@ -195,12 +204,12 @@ Proposals to react to, so Monday morning is a sign-off rather than a blank page.
 | TOOL-1 🟢 | PR and issue templates fit for the week. Move the PR template to `.github/PULL_REQUEST_TEMPLATE.md` (in `.github/ISSUE_TEMPLATE/`, GitHub never uses it) and align its checklist with the guide: the frontmatter lists differ (the guide adds `type`), and it only describes the signpost structure, not case studies. `new-page-request.md` still talks about "the RDMkit website" and sets a `new page request` label that doesn't exist. Add CW-1's "ready for review" criteria once decided | Must | S | GitHub | — |
 | ✅ TOOL-2 🟢 | Fix fork previews. The guide's option A (Pages → *Deploy from a branch*) uses GitHub's built-in Jekyll, which doesn't run the site's own plugin (`_plugins/inline_svg.rb`, used by `related-pages.html` and the navigation tiles), so a fork preview most likely fails to build. Test on a fork. If so, rewrite option A around *Source: GitHub Actions*; note that `jekyll.yml` deploys only from the default branch or a manual run. [#172] adds a second plugin, so this matters more after Wednesday | Must | S | GitHub Pages, Jekyll | — |
 | TOOL-3 | Labels and a board view: create the review-status labels CW-1 decides on, a project view of content PRs by status for the triage person | Must | S | GitHub | CW-1 |
-| TOOL-4 🟢 | Page templates ([#25]): check `pages/_TEMPLATE_page.md` and `pages/case-studies/_TEMPLATE_case_study.md` against the style guide before the content group uses them, with an editor. Later: align them with the validator (TOOL-7); drop the indicator template once [#172] is merged (those pages are generated) | Should | M | Markdown, editors | — |
+| 🔄 TOOL-4 🟢 | Page templates ([#25]): check `pages/_TEMPLATE_page.md` and `pages/case-studies/_TEMPLATE_case_study.md` against the style guide before the content group uses them, with an editor. Later: align them with the validator (TOOL-7); drop the indicator template once [#172] is merged (those pages are generated) | Should | M | Markdown, editors | — |
 | TOOL-5 🟢 | **PR-Agent**: trial the [PR-Agent] GitHub Action on a fork on Monday, tuned with `extra_instructions` to the style guide, templates and frontmatter. If the board agrees, turn it on for the week's content PRs as advisory comments, never approval. Compare with Copilot review, which already ran on [#160]. Friday: keep, tune or drop | Should | M | GitHub Actions | API key |
 | TOOL-6 🟢 | [#169] baseline cleanup: contributor-name variants, missing `CONTRIBUTORS.yaml` entries, resource metadata (the list is in the issue) | Should | M | YAML | — |
 | TOOL-7 | [#169] frontmatter validator with positive and negative tests. **Advisory first** (comments, not a failing check) so content PRs this week get feedback without being blocked; blocking once the baseline is clean | Should | L | Python, GitHub Actions | TOOL-6, the editorial decisions in [#169] |
-| TOOL-8 🟢 | [#160] link checker (closes [#146]): fix the internal-link base URL problem from the review, merge | Should | M | GitHub Actions | — |
-| TOOL-9 | CODEOWNERS ([#143], picks up [#167]): request reviewers automatically following CW-1. Pages → editors, `_sass`/`assets` → design, `.github`/`_plugins` → technical | Should | S | GitHub | CW-1 |
+| ✅ TOOL-8 🟢 | [#160] link checker (closes [#146]): fix the internal-link base URL problem from the review, merge | Should | M | GitHub Actions | — |
+| ✅ TOOL-9 | CODEOWNERS ([#143], picks up [#167]): request reviewers automatically following CW-1. Pages → editors, `_sass`/`assets` → design, `.github`/`_plugins` → technical | Should | S | GitHub | CW-1 |
 | TOOL-10 🟢 | Devcontainer / Codespaces config: build and preview the site in the browser, no local Ruby. **Ideally ready before Monday** | Should | M | devcontainer, Jekyll | — |
 | TOOL-11 🟢 | Per-PR previews (Netlify or Cloudflare deploy previews), so reviewers see the rendered page without the author's fork. TOOL-2 covers most of the need | Could | M | GitHub Actions | — |
 
@@ -210,11 +219,11 @@ The workflow in practice. People with merge rights on the handbook take the firs
 
 | ID | Task | Pri | Size | Depends on |
 |---|---|---|---|---|
-| H-1 | Monday afternoon: put the four waiting content PRs ([#159], [#173], [#176], [#177]) through v1. It tests the workflow before the content group arrives and clears the backlog | Must | S | CW-1 |
-| H-2 | Tuesday to Friday: triage at the CW-1 times. Label, assign a reviewer, chase, merge what is approved. Note where PRs wait, for the retro | Must | M | CW-1, CW-2 |
-| H-3 🟢 | [#163] style-guide link (closes [#142]); fold [#148] into it. The content group needs those links working | Should | S | — |
-| H-4 🟢 | [#164] remove the dead tool-list workflows | Should | S | — |
-| H-5 🟢 | Registry identifiers ([#144]) for `_data/tool_and_resource_list.yml` from bio.tools / FAIRsharing. Decide first whether it has to run again or is a one-off | Could | M | — |
+| ✅ H-1 | Monday afternoon: put the four waiting content PRs ([#159], [#173], [#176], [#177]) through v1. It tests the workflow before the content group arrives and clears the backlog | Must | S | CW-1 |
+| ✅ H-2 | Tuesday to Friday: triage at the CW-1 times. Label, assign a reviewer, chase, merge what is approved. Note where PRs wait, for the retro | Must | M | CW-1, CW-2 |
+| ✅ H-3 🟢 | [#163] style-guide link (closes [#142]); fold [#148] into it. The content group needs those links working | Should | S | — |
+| ✅ H-4 🟢 | [#164] remove the dead tool-list workflows | Should | S | — |
+| ✅ H-5 🟢 | Registry identifiers ([#144]) for `_data/tool_and_resource_list.yml` from bio.tools / FAIRsharing. Decide first whether it has to run again or is a one-off | Could | M | — |
 
 ---
 
@@ -261,6 +270,10 @@ For both:
 [#22]: https://github.com/elixir-europe/rdm-maturity-model/issues/22
 [#23]: https://github.com/elixir-europe/rdm-maturity-model/pull/23
 [#24]: https://github.com/elixir-europe/rdm-maturity-model/issues/24
+[#26]: https://github.com/elixir-europe/rdm-maturity-model/issues/26
+[#27]: https://github.com/elixir-europe/rdm-maturity-model/issues/27
+[#28]: https://github.com/elixir-europe/rdm-maturity-model/pull/28
+[#29]: https://github.com/elixir-europe/rdm-maturity-model/pull/29
 [`c03ff4a`]: https://github.com/elixir-europe/rdm-maturity-model/commit/c03ff4a
 [18172336]: https://zenodo.org/records/18172336
 [10.5281/zenodo.18172335]: https://doi.org/10.5281/zenodo.18172335
@@ -297,3 +310,8 @@ For both:
 [#175]: https://github.com/elixir-europe/ds-handbook/issues/175
 [#176]: https://github.com/elixir-europe/ds-handbook/pull/176
 [#177]: https://github.com/elixir-europe/ds-handbook/pull/177
+[#200]: https://github.com/elixir-europe/ds-handbook/pull/200
+[#203]: https://github.com/elixir-europe/ds-handbook/issues/203
+[#214]: https://github.com/elixir-europe/ds-handbook/issues/214
+[#224]: https://github.com/elixir-europe/ds-handbook/issues/224
+[#225]: https://github.com/elixir-europe/ds-handbook/issues/225
