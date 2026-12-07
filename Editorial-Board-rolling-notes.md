@@ -1,4 +1,60 @@
-## 2026-12-07
+## 2026-12-07 (2/2): Contentathon Session
+### Domain 
+- related issue: https://github.com/elixir-europe/ds-handbook/issues/235
+- dshandbook
+	- data stewardship is way long
+	- others with the name?
+		- data science, data structure handbook ← kinda on topic, not too bad
+		- ds automobile uk
+	- .elixir-europe.org
+	- ds-handbook?
+- who registers the link?
+	- Vilem will talk to the hub
+
+### Contributor authorship
+- MM: everyone for all of it (changed from people per page)
+	- MM is very different from all our other content, as it's stand alone and pulled form external source
+- camp fires
+	- draft writing & reviewing? <- do we want to keep this distinction?
+	- author (main case contact)? story tellers?
+		- no need to make this a new backend role if it just an addition to the overview card
+	- → story teller - write an issue (Jeanne)
+- guidance
+	- so many people also for the original draft
+	- changing text requires to ask authors again and again if they are explcitly mentioned on each page
+- we need a “**Contribution attribution rationale**” section in our about (so people can understand why we do it that way)
+- do we want to separate contributions at all?
+	- case studies need a person? should be at the top, its their story and it’s interesting for contacting
+	- does not need it's own category though
+
+### Previous discussions / decisions / issues recorded?
+- what did we discuss? do we have documentation?
+	- not really
+- authorship and contribution?
+	- Mijke took photos of the BioHack flipcharts?
+
+### Content onboarding pipeline?
+- what happens between hitting send and seeing the page?
+- how do we determine who is assigned to the pull request?
+- where are we still stumbling?
+
+### Harmonize templates
+- are we happy with the results?
+- are there still clashes between the two? (post vs fire)
+
+### Authorship for the Zenodo?
+- how do we list us?
+	- all authors?
+	- consortium?
+- Versioning?
+	- can follow the decision pattern, gets new metadata
+
+
+### Page life cycle
+- learn from RDMkit - what do they face and how do they solve it?
+- maybe we don’t need new roles (for contributors)
+
+## 2026-12-07 (1/2): EB Meeting
 Mijke, Vilem, Hana, Marina, Heleri, Jeanne, Federico (first half)
 
 ### Report on [BioHackathon](https://github.com/elixir-europe/ds-handbook/wiki/2026-BioHackathon-Project)
