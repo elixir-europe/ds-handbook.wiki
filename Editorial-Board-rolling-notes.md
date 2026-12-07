@@ -1,3 +1,73 @@
+## 2026-12-07
+Mijke, Vilem, Hana, Marina, Heleri, Jeanne, Federico (first half)
+
+### Report on BioHackathon
+- Hana: 
+	- activities were mostly adding page content
+	- several topics were raised for the EB
+	- we need to document how contribution workflows go, suggestion: EB contentathon to create this
+- Jeanne: 
+	- mid-week poster: our presence is important to raise awareness on DS and RDM
+- Vilem: 
+	- moving everything to have a single source for the MM - done
+- Federico: ETT project at the BioHack
+	- how to transfer info from page content metadata to JSON file for exposure
+	- probably not merged yet
+	- schema.org gave a website profile - moved to page profile, added attributes (now with possible list based on schema.org)
+		- CReDiT
+		- a student is working on something to allow better credit giving and potentially linking to ORCID
+- Mijke
+	- sitting together was very helpful - do a staff exchange?
+### Official Release of DSH
+- Time line?
+	- Love Data week in February?
+- How much content expected?
+- We did not talk about that yet
+- Define issues that we want to solve before we remove the “under construction” bar
+	- ELIXIR logo somewhere
+	- accessibility (should be fixed reg. colors)
+	- Zenodo integration - give a DOI to the release (for hub interaction) ← Hub needs to be happy first
+	- Guidance on how to contribute etc (Xenia? - similar to previous sites)
+	- domain
+- Full release with outreach needs to be planned
+### Staff exchange
+- connect to release time line
+- February might be too quick
+	- deadline for first wave is in January
+	- second wave in March?
+	- plan 4 months in advance
+	- unclear when evaluation is taking place - collecting or immediate? - we might need to go very fast; send application for wave 2 after wave 1 deadline is done?
+- program only gives travel reimbursement (no food or PMs) - we need to make it small = EB only
+- travel grants might be an additional source of money
+- needs only 1 page and very little prep, should be easy to go quickly
+- one hosting institution needs to take the money and handle reimbursement
+- just sumbit again if decline for round 1
+- Mijke is volunteering to create the proposal now-ish, Marina also has a bit of time in Dec (after christmas)
+- idea is that up to 5 organizations (not too many) should take part (officially)
+	- 3 people from Luxemburg, if it’s close they can go by car
+	- some people found reimbursement too complicated
+- [[Cascading grants | STARDAST](https://www.stardast.eu/cascading-grants)](https://www.stardast.eu/cascading-grants "https://www.stardast.eu/cascading-grants") 
+	- Supporting staff exchanges that connect data stewards across organisations, sectors and countries, enabling hands-on learning, shared expertise and lasting professional networks.
+	- would give us additional visibility if we apply for that
+	- Heleri joins STARDAST meeting in January or so
+		- there is a de.NBI person involved - Simone - should be roped into DSH
+- Vienna? (Jeanne’s new job, see below)
+- Marina might not be eligible? might be depending on node coordinator / being mentioned on some website as contributor
+### January EB Working Sessions
+- 13.01. (without Jeanne)
+- 20.01. 
+- work together for a couple of hours
+	- guide to contribute
+	- book full day, do morning together, afternoon for breakouts
+	- start at 10:00 and block the rest of the day
+- start doc on priorities / list of to dos - Heleri does orga
+- find regular tiime slot for EB?
+### Document decisions (close to how to contribute)
+- how to assign authorship (Vilem & Mijke wanted to work on that)
+- other issues?
+### Other news
+- Jeanne has a new job: communication & community building at library of Uni Vienna (i.e. can spend more time on DSH and international networking is a strategic goal)
+
 ## 2026-09-24
 Mijke, Hana, Niclas, Heleri, Jeanne, Vilem
 
