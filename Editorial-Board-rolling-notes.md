@@ -1,7 +1,7 @@
 ## 2026-12-07
 Mijke, Vilem, Hana, Marina, Heleri, Jeanne, Federico (first half)
 
-### Report on BioHackathon
+### Report on [BioHackathon](https://github.com/elixir-europe/ds-handbook/wiki/2026-BioHackathon-Project)
 - Hana: 
 	- activities were mostly adding page content
 	- several topics were raised for the EB
