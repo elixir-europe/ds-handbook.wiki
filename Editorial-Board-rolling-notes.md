@@ -5,11 +5,11 @@ Mijke, Vilem, Hana, Marina, Heleri, Jeanne, Federico (first half)
 - Hana: 
 	- activities were mostly adding page content
 	- several topics were raised for the EB
-	- we need to document how contribution workflows go, suggestion: EB contentathon to create this
+	- we need to document how contribution workflows go, suggestion: EB contentathon to create this [Issue #237](https://github.com/elixir-europe/ds-handbook/issues/237)
 - Jeanne: 
 	- mid-week poster: our presence is important to raise awareness on DS and RDM
 - Vilem: 
-	- moving everything to have a single source for the MM - done
+	- moving everything to have a single source for the MM - done [PR #172](https://github.com/elixir-europe/ds-handbook/pull/172)
 - Federico: ETT project at the BioHack
 	- how to transfer info from page content metadata to JSON file for exposure
 	- probably not merged yet
@@ -19,19 +19,19 @@ Mijke, Vilem, Hana, Marina, Heleri, Jeanne, Federico (first half)
 - Mijke
 	- sitting together was very helpful - do a staff exchange?
 ### Official Release of DSH
-- Time line?
+- Time line? [Issue #239](https://github.com/elixir-europe/ds-handbook/issues/239)
 	- Love Data week in February?
-- How much content expected?
+- How much content expected? [Issue #239](https://github.com/elixir-europe/ds-handbook/issues/239)
 - We did not talk about that yet
-- Define issues that we want to solve before we remove the “under construction” bar
-	- ELIXIR logo somewhere
-	- accessibility (should be fixed reg. colors)
-	- Zenodo integration - give a DOI to the release (for hub interaction) ← Hub needs to be happy first
-	- Guidance on how to contribute etc (Xenia? - similar to previous sites)
-	- domain
-- Full release with outreach needs to be planned
+- Define issues that we want to solve before we remove the “under construction” bar [Milestone: Official release](https://github.com/elixir-europe/ds-handbook/milestone/1), [Issue #238](https://github.com/elixir-europe/ds-handbook/issues/238)
+	- ELIXIR logo somewhere [Issue #227](https://github.com/elixir-europe/ds-handbook/issues/227)
+	- accessibility (should be fixed reg. colors) [Issue #158](https://github.com/elixir-europe/ds-handbook/issues/158)
+	- Zenodo integration - give a DOI to the release (for hub interaction) ← Hub needs to be happy first [Issue #145](https://github.com/elixir-europe/ds-handbook/issues/145), [Issue #234](https://github.com/elixir-europe/ds-handbook/issues/234)
+	- Guidance on how to contribute etc (Xenia? - similar to previous sites) [Issue #237](https://github.com/elixir-europe/ds-handbook/issues/237)
+	- domain [Issue #235](https://github.com/elixir-europe/ds-handbook/issues/235)
+- Full release with outreach needs to be planned [Issue #239](https://github.com/elixir-europe/ds-handbook/issues/239)
 ### Staff exchange
-- connect to release time line
+- connect to release time line [Issue #239](https://github.com/elixir-europe/ds-handbook/issues/239)
 - February might be too quick
 	- deadline for first wave is in January
 	- second wave in March?
@@ -57,13 +57,13 @@ Mijke, Vilem, Hana, Marina, Heleri, Jeanne, Federico (first half)
 - 13.01. (without Jeanne)
 - 20.01. 
 - work together for a couple of hours
-	- guide to contribute
+	- guide to contribute [Issue #237](https://github.com/elixir-europe/ds-handbook/issues/237)
 	- book full day, do morning together, afternoon for breakouts
 	- start at 10:00 and block the rest of the day
 - start doc on priorities / list of to dos - Heleri does orga
 - find regular tiime slot for EB?
 ### Document decisions (close to how to contribute)
-- how to assign authorship (Vilem & Mijke wanted to work on that)
+- how to assign authorship (Vilem & Mijke wanted to work on that) [Issue #236](https://github.com/elixir-europe/ds-handbook/issues/236)
 - other issues?
 ### Other news
 - Jeanne has a new job: communication & community building at library of Uni Vienna (i.e. can spend more time on DSH and international networking is a strategic goal)
